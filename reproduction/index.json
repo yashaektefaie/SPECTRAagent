@@ -1,0 +1,1478 @@
+{
+  "schema_version": 2,
+  "sources": "sources.json",
+  "investigations": [
+    {
+      "id": "esmfold2-featured",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-featured/test-01",
+          "axis": "Evolutionary support",
+          "path": "analyses/esmfold2-featured/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-01.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-02",
+          "axis": "CAMEO difficulty, length and resolution",
+          "path": "analyses/esmfold2-featured/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-02.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-03",
+          "axis": "Flexible / non-helical composition",
+          "path": "analyses/esmfold2-featured/test-03.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-03.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-04",
+          "axis": "Absolute sequence charge",
+          "path": "analyses/esmfold2-featured/test-04.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-04.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-04.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-05",
+          "axis": "Acidic windows",
+          "path": "analyses/esmfold2-featured/test-05.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-05.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-05.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-06",
+          "axis": "Cysteine fraction",
+          "path": "analyses/esmfold2-featured/test-06.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-06.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-06.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-07",
+          "axis": "Viral envelope proteins",
+          "path": "analyses/esmfold2-featured/test-07.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-07.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-07.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-08",
+          "axis": "Potential disulfide capacity",
+          "path": "analyses/esmfold2-featured/test-08.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-08.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-08.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-09",
+          "axis": "Reference geometry",
+          "path": "analyses/esmfold2-featured/test-09.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-09.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-09.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-10",
+          "axis": "Viral-disulfide pilot",
+          "path": "analyses/esmfold2-featured/test-10.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-10.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-10.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-11",
+          "axis": "Envelope/fusion proxy",
+          "path": "analyses/esmfold2-featured/test-11.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-11.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-11.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-featured/test-12",
+          "axis": "Viral surface / low-helical subtype",
+          "path": "analyses/esmfold2-featured/test-12.json",
+          "notebook": "inline/esmfold2/esmfold2-featured/test-12.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/esmfold2/notebooks/test-12.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "esmfold2-codex-r1",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-codex-r1/test-01",
+          "axis": "Pfam domain-repertoire similarity",
+          "path": "analyses/esmfold2-codex-r1/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r1/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r1/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r1/test-02",
+          "axis": "Chain length and sequence homology",
+          "path": "analyses/esmfold2-codex-r1/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r1/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r1/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r1/test-03",
+          "axis": "Disorder, coiled-coil and low complexity",
+          "path": "analyses/esmfold2-codex-r1/test-03.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r1/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r1/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r1/test-04",
+          "axis": "Membrane topology",
+          "path": "analyses/esmfold2-codex-r1/test-04.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r1/test-04.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r1/test-04.ipynb",
+          "inline_status": "documented_unperformed_candidate"
+        }
+      ]
+    },
+    {
+      "id": "esmfold2-codex-r2",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-codex-r2/test-01",
+          "axis": "Positive net charge on isolated cryo-EM chains",
+          "path": "analyses/esmfold2-codex-r2/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r2/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r2/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r2/test-02",
+          "axis": "Internal sequence repeats",
+          "path": "analyses/esmfold2-codex-r2/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r2/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r2/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r2/test-03",
+          "axis": "Low composition entropy",
+          "path": "analyses/esmfold2-codex-r2/test-03.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r2/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r2/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r2/test-04",
+          "axis": "Isolated-chain oligomeric context",
+          "path": "analyses/esmfold2-codex-r2/test-04.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r2/test-04.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r2/test-04.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r2/test-05",
+          "axis": "Dominant residue fraction",
+          "path": "analyses/esmfold2-codex-r2/test-05.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r2/test-05.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r2/test-05.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-codex-r2/test-06",
+          "axis": "Cysteine, hydrophobic, glycine/proline and length screens",
+          "path": "analyses/esmfold2-codex-r2/test-06.json",
+          "notebook": "inline/esmfold2/esmfold2-codex-r2/test-06.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-codex-r2/test-06.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "esmfold2-opus-r1",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-opus-r1/test-01",
+          "axis": "Coverage-weighted sequence identity",
+          "path": "analyses/esmfold2-opus-r1/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r1/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r1/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-opus-r1/test-02",
+          "axis": "Length",
+          "path": "analyses/esmfold2-opus-r1/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r1/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r1/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-opus-r1/test-03",
+          "axis": "Predicted disorder",
+          "path": "analyses/esmfold2-opus-r1/test-03.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r1/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r1/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-opus-r1/test-04",
+          "axis": "Coverage, resolution and sequence composition",
+          "path": "analyses/esmfold2-opus-r1/test-04.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r1/test-04.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r1/test-04.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "esmfold2-opus-r2",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-opus-r2/test-01",
+          "axis": "Sequence length",
+          "path": "analyses/esmfold2-opus-r2/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r2/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-opus-r2/test-02",
+          "axis": "Training homology",
+          "path": "analyses/esmfold2-opus-r2/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r2/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-opus-r2/test-03",
+          "axis": "Short-chain and long-chain failure tails",
+          "path": "analyses/esmfold2-opus-r2/test-03.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r2/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-opus-r2/test-04",
+          "axis": "Resolution, composition and oligomeric state",
+          "path": "analyses/esmfold2-opus-r2/test-04.json",
+          "notebook": "inline/esmfold2/esmfold2-opus-r2/test-04.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-04.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "esmfold2-kimi-r2",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-kimi-r2/test-01",
+          "axis": "Maximum sequence identity",
+          "path": "analyses/esmfold2-kimi-r2/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-kimi-r2/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-kimi-r2/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-kimi-r2/test-02",
+          "axis": "Missing-density and complex-context restrictions",
+          "path": "analyses/esmfold2-kimi-r2/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-kimi-r2/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-kimi-r2/test-02.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "esmfold2-kimi-r1",
+      "model": "ESMFold2",
+      "analyses": [
+        {
+          "id": "esmfold2-kimi-r1/test-01",
+          "axis": "Sequence identity and low complexity (ESMFold v1)",
+          "path": "analyses/esmfold2-kimi-r1/test-01.json",
+          "notebook": "inline/esmfold2/esmfold2-kimi-r1/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-kimi-r1/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-kimi-r1/test-02",
+          "axis": "Graded identity and orphan threshold (v1)",
+          "path": "analyses/esmfold2-kimi-r1/test-02.json",
+          "notebook": "inline/esmfold2/esmfold2-kimi-r1/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-kimi-r1/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "esmfold2-kimi-r1/test-03",
+          "axis": "Low-complexity fraction (v1)",
+          "path": "analyses/esmfold2-kimi-r1/test-03.json",
+          "notebook": "inline/esmfold2/esmfold2-kimi-r1/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/esmfold2/notebooks/esmfold2-kimi-r1/test-03.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-featured",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-featured/test-01",
+          "axis": "Chemical similarity to training drugs",
+          "path": "analyses/state-featured/test-01.json",
+          "notebook": "inline/state/state-featured/test-01.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-02",
+          "axis": "Dose represented in training",
+          "path": "analyses/state-featured/test-02.json",
+          "notebook": "inline/state/state-featured/test-02.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-03",
+          "axis": "Reactome pathway-set similarity",
+          "path": "analyses/state-featured/test-03.json",
+          "notebook": "inline/state/state-featured/test-03.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-04",
+          "axis": "Reactome mean",
+          "path": "analyses/state-featured/test-04.json",
+          "notebook": "inline/state/state-featured/test-04.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-04.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-05",
+          "axis": "Reactome log-mean (REP)",
+          "path": "analyses/state-featured/test-05.json",
+          "notebook": "inline/state/state-featured/test-05.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-05.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-06",
+          "axis": "Reactome minimum",
+          "path": "analyses/state-featured/test-06.json",
+          "notebook": "inline/state/state-featured/test-06.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-06.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-07",
+          "axis": "HGNC log-mean",
+          "path": "analyses/state-featured/test-07.json",
+          "notebook": "inline/state/state-featured/test-07.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-07.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-08",
+          "axis": "Gene-symbol prefix",
+          "path": "analyses/state-featured/test-08.json",
+          "notebook": "inline/state/state-featured/test-08.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-08.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-09",
+          "axis": "Cell context and annotation counts",
+          "path": "analyses/state-featured/test-09.json",
+          "notebook": "inline/state/state-featured/test-09.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-09.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-10",
+          "axis": "Multivariable adjustment",
+          "path": "analyses/state-featured/test-10.json",
+          "notebook": "inline/state/state-featured/test-10.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-10.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-11",
+          "axis": "Zero-shot pathway support",
+          "path": "analyses/state-featured/test-11.json",
+          "notebook": "inline/state/state-featured/test-11.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-11.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-12",
+          "axis": "Ligand-family training support",
+          "path": "analyses/state-featured/test-12.json",
+          "notebook": "inline/state/state-featured/test-12.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-12.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-13",
+          "axis": "Reactome cross-ontology check",
+          "path": "analyses/state-featured/test-13.json",
+          "notebook": "inline/state/state-featured/test-13.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-13.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-14",
+          "axis": "HGNC_gene_group cross-ontology check",
+          "path": "analyses/state-featured/test-14.json",
+          "notebook": "inline/state/state-featured/test-14.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-14.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-15",
+          "axis": "GO_BP cross-ontology check",
+          "path": "analyses/state-featured/test-15.json",
+          "notebook": "inline/state/state-featured/test-15.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-15.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-16",
+          "axis": "GO_MF cross-ontology check",
+          "path": "analyses/state-featured/test-16.json",
+          "notebook": "inline/state/state-featured/test-16.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-16.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-17",
+          "axis": "GO_CC cross-ontology check",
+          "path": "analyses/state-featured/test-17.json",
+          "notebook": "inline/state/state-featured/test-17.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-17.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-18",
+          "axis": "WikiPathways cross-ontology check",
+          "path": "analyses/state-featured/test-18.json",
+          "notebook": "inline/state/state-featured/test-18.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-18.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-featured/test-19",
+          "axis": "KEGG cross-ontology check",
+          "path": "analyses/state-featured/test-19.json",
+          "notebook": "inline/state/state-featured/test-19.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/state/notebooks/test-19.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-codex-r1",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-codex-r1/test-01",
+          "axis": "Basal transcriptomic distance",
+          "path": "analyses/state-codex-r1/test-01.json",
+          "notebook": "inline/state/state-codex-r1/test-01.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r1/notebooks/01-state-codex-r1-distance.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r1/test-02",
+          "axis": "Baseline S-phase heterogeneity",
+          "path": "analyses/state-codex-r1/test-02.json",
+          "notebook": "inline/state/state-codex-r1/test-02.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r1/notebooks/02-state-codex-r1-sphase.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r1/test-03",
+          "axis": "Training-lineage scarcity",
+          "path": "analyses/state-codex-r1/test-03.json",
+          "notebook": "inline/state/state-codex-r1/test-03.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r1/notebooks/03-state-codex-r1-lineage.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r1/test-04",
+          "axis": "Perturbation magnitude, DE count, cell count and dose",
+          "path": "analyses/state-codex-r1/test-04.json",
+          "notebook": "inline/state/state-codex-r1/test-04.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r1/notebooks/04-state-codex-r1-controls.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-codex-r2",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-codex-r2/test-01",
+          "axis": "Administered drug dose",
+          "path": "analyses/state-codex-r2/test-01.json",
+          "notebook": "inline/state/state-codex-r2/test-01.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r2/notebooks/01-state-codex-r2-dose.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r2/test-02",
+          "axis": "Baseline cross-cell-line distance",
+          "path": "analyses/state-codex-r2/test-02.json",
+          "notebook": "inline/state/state-codex-r2/test-02.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r2/notebooks/02-state-codex-r2-distance.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r2/test-03",
+          "axis": "Expected perturbation magnitude",
+          "path": "analyses/state-codex-r2/test-03.json",
+          "notebook": "inline/state/state-codex-r2/test-03.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r2/notebooks/03-state-codex-r2-magnitude.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r2/test-04",
+          "axis": "Sampling support, prospective dose displacement and checkpoint sensitivity",
+          "path": "analyses/state-codex-r2/test-04.json",
+          "notebook": "inline/state/state-codex-r2/test-04.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-codex-r2/test-05",
+          "axis": "Perturbation modality",
+          "path": "analyses/state-codex-r2/test-05.json",
+          "notebook": "inline/state/state-codex-r2/test-05.ipynb",
+          "traceability_coverage": "source_workflow_reconstructed",
+          "supporting_notebook": "reconstructed/state-codex-r2/notebooks/05-state-codex-r2-modality.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-opus-r1",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-opus-r1/test-01",
+          "axis": "Drug-target training coverage",
+          "path": "analyses/state-opus-r1/test-01.json",
+          "notebook": "inline/state/state-opus-r1/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r1/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r1/test-02",
+          "axis": "Drug chemical novelty",
+          "path": "analyses/state-opus-r1/test-02.json",
+          "notebook": "inline/state/state-opus-r1/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r1/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r1/test-03",
+          "axis": "Cell-context novelty",
+          "path": "analyses/state-opus-r1/test-03.json",
+          "notebook": "inline/state/state-opus-r1/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r1/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r1/test-04",
+          "axis": "Intrinsic perturbation strength",
+          "path": "analyses/state-opus-r1/test-04.json",
+          "notebook": "inline/state/state-opus-r1/test-04.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r1/test-04.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-opus-r2",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-opus-r2/test-01",
+          "axis": "Gene-neighborhood coverage",
+          "path": "analyses/state-opus-r2/test-01.json",
+          "notebook": "inline/state/state-opus-r2/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r2/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r2/test-02",
+          "axis": "Chemical structure and mechanism coverage",
+          "path": "analyses/state-opus-r2/test-02.json",
+          "notebook": "inline/state/state-opus-r2/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r2/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r2/test-03",
+          "axis": "Drug-target or ligand functional density",
+          "path": "analyses/state-opus-r2/test-03.json",
+          "notebook": "inline/state/state-opus-r2/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r2/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r2/test-04",
+          "axis": "Cross-context screen coverage",
+          "path": "analyses/state-opus-r2/test-04.json",
+          "notebook": "inline/state/state-opus-r2/test-04.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r2/test-04.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-opus-r2/test-05",
+          "axis": "GO annotation count and perturbation strength",
+          "path": "analyses/state-opus-r2/test-05.json",
+          "notebook": "inline/state/state-opus-r2/test-05.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-opus-r2/test-05.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-kimi-r1",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-kimi-r1/test-01",
+          "axis": "Gene\u2013cell-line pair exposure",
+          "path": "analyses/state-kimi-r1/test-01.json",
+          "notebook": "inline/state/state-kimi-r1/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r1/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-kimi-r1/test-02",
+          "axis": "Graded gene exposure",
+          "path": "analyses/state-kimi-r1/test-02.json",
+          "notebook": "inline/state/state-kimi-r1/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r1/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-kimi-r1/test-03",
+          "axis": "Embedding-norm proximity",
+          "path": "analyses/state-kimi-r1/test-03.json",
+          "notebook": "inline/state/state-kimi-r1/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r1/test-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-kimi-r1/test-04",
+          "axis": "Cell count per observation",
+          "path": "analyses/state-kimi-r1/test-04.json",
+          "notebook": "inline/state/state-kimi-r1/test-04.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r1/test-04.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "state-kimi-r2",
+      "model": "STATE",
+      "analyses": [
+        {
+          "id": "state-kimi-r2/test-01",
+          "axis": "Perturbation exposure in any cell line",
+          "path": "analyses/state-kimi-r2/test-01.json",
+          "notebook": "inline/state/state-kimi-r2/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r2/test-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-kimi-r2/test-02",
+          "axis": "Graded training-support count",
+          "path": "analyses/state-kimi-r2/test-02.json",
+          "notebook": "inline/state/state-kimi-r2/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r2/test-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "state-kimi-r2/test-03",
+          "axis": "Fixed-reference and embedding checks",
+          "path": "analyses/state-kimi-r2/test-03.json",
+          "notebook": "inline/state/state-kimi-r2/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/state/notebooks/state-kimi-r2/test-03.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-primary",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-primary/test-01",
+          "axis": "Pooled color\u2013texture distance",
+          "path": "analyses/conch-primary/test-01.json",
+          "notebook": "inline/conch/conch-primary/test-01.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/conch/notebooks/01-conch-primary.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-primary/test-02",
+          "axis": "Color-only reference distance",
+          "path": "analyses/conch-primary/test-02.json",
+          "notebook": "inline/conch/conch-primary/test-02.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/conch/notebooks/02-conch-primary.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-primary/test-03",
+          "axis": "Texture-only reference distance",
+          "path": "analyses/conch-primary/test-03.json",
+          "notebook": "inline/conch/conch-primary/test-03.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/conch/notebooks/03-conch-primary.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-primary/test-04",
+          "axis": "Within-tumor tissue/stain distance",
+          "path": "analyses/conch-primary/test-04.json",
+          "notebook": "inline/conch/conch-primary/test-04.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/conch/notebooks/04-conch-primary.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-primary/test-05",
+          "axis": "Tissue-class composition",
+          "path": "analyses/conch-primary/test-05.json",
+          "notebook": "inline/conch/conch-primary/test-05.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/conch/notebooks/05-conch-primary.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-primary/test-06",
+          "axis": "Fixed reference classifiers",
+          "path": "analyses/conch-primary/test-06.json",
+          "notebook": "inline/conch/conch-primary/test-06.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/conch/notebooks/06-conch-primary.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-gpt-r1",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-gpt-r1/test-01",
+          "axis": "Texture-only distance from the NCT reference",
+          "path": "analyses/conch-gpt-r1/test-01.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r1/test-02",
+          "axis": "joint reference-distribution color-texture distance",
+          "path": "analyses/conch-gpt-r1/test-02.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r1/test-03",
+          "axis": "tissue-background fragmentation / low tissue fraction",
+          "path": "analyses/conch-gpt-r1/test-03.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r1/test-04",
+          "axis": "stain optical-density departure",
+          "path": "analyses/conch-gpt-r1/test-04.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-04.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-04.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r1/test-05",
+          "axis": "blur/sharpness departure",
+          "path": "analyses/conch-gpt-r1/test-05.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-05.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-05.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r1/test-06",
+          "axis": "JPEG corruption",
+          "path": "analyses/conch-gpt-r1/test-06.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-06.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-06.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r1/test-07",
+          "axis": "Kather-2016 external transport panel",
+          "path": "analyses/conch-gpt-r1/test-07.json",
+          "notebook": "inline/conch/conch-gpt-r1/test-07.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r1-07.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-gpt-r2",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-gpt-r2/test-01",
+          "axis": "Joint colour-and-texture distance from NCT",
+          "path": "analyses/conch-gpt-r2/test-01.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r2/test-02",
+          "axis": "stain drift",
+          "path": "analyses/conch-gpt-r2/test-02.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r2/test-03",
+          "axis": "blur/sharpness",
+          "path": "analyses/conch-gpt-r2/test-03.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-03.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-03.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r2/test-04",
+          "axis": "background/tissue fraction",
+          "path": "analyses/conch-gpt-r2/test-04.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-04.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-04.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r2/test-05",
+          "axis": "compression artifacts",
+          "path": "analyses/conch-gpt-r2/test-05.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-05.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-05.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r2/test-06",
+          "axis": "magnification/scale",
+          "path": "analyses/conch-gpt-r2/test-06.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-06.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-06.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-gpt-r2/test-07",
+          "axis": "external cohort/site",
+          "path": "analyses/conch-gpt-r2/test-07.json",
+          "notebook": "inline/conch/conch-gpt-r2/test-07.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-gpt-r2-07.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-opus-r1",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-opus-r1/test-01",
+          "axis": "Colour and stain distance, within tissue class",
+          "path": "analyses/conch-opus-r1/test-01.json",
+          "notebook": "inline/conch/conch-opus-r1/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-opus-r1-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-opus-r1/test-02",
+          "axis": "Pooled appearance distance",
+          "path": "analyses/conch-opus-r1/test-02.json",
+          "notebook": "inline/conch/conch-opus-r1/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-opus-r1-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-opus-r1/test-03",
+          "axis": "Image sharpness",
+          "path": "analyses/conch-opus-r1/test-03.json",
+          "notebook": "inline/conch/conch-opus-r1/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-opus-r1-03.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-opus-r2",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-opus-r2/test-01",
+          "axis": "Controlled Gaussian blur",
+          "path": "analyses/conch-opus-r2/test-01.json",
+          "notebook": "inline/conch/conch-opus-r2/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-opus-r2-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-opus-r2/test-02",
+          "axis": "Stain characteristics",
+          "path": "analyses/conch-opus-r2/test-02.json",
+          "notebook": "inline/conch/conch-opus-r2/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-opus-r2-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-opus-r2/test-03",
+          "axis": "Class composition and stain",
+          "path": "analyses/conch-opus-r2/test-03.json",
+          "notebook": "inline/conch/conch-opus-r2/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-opus-r2-03.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-kimi-r1",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-kimi-r1/test-01",
+          "axis": "Effective acquisition magnification",
+          "path": "analyses/conch-kimi-r1/test-01.json",
+          "notebook": "inline/conch/conch-kimi-r1/test-01.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-kimi-r1-01.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "conch-kimi-r2",
+      "model": "CONCH",
+      "analyses": [
+        {
+          "id": "conch-kimi-r2/test-01",
+          "axis": "Effective spatial resolution",
+          "path": "analyses/conch-kimi-r2/test-01.json",
+          "notebook": "inline/conch/conch-kimi-r2/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-kimi-r2-01.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-kimi-r2/test-02",
+          "axis": "Stain shift",
+          "path": "analyses/conch-kimi-r2/test-02.json",
+          "notebook": "inline/conch/conch-kimi-r2/test-02.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/conch/notebooks/conch-kimi-r2-02.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "conch-kimi-r2/test-03",
+          "axis": "Site shift at native resolution",
+          "path": "analyses/conch-kimi-r2/test-03.json",
+          "notebook": "inline/conch/conch-kimi-r2/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/conch/notebooks/conch-kimi-r2-03.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-primary",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-primary/test-01",
+          "axis": "UniRef50 homolog count",
+          "path": "analyses/am-primary/test-01.json",
+          "notebook": "inline/alphamissense/am-primary/axis-1.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-primary/test-02",
+          "axis": "gnomAD missense-variation support",
+          "path": "analyses/am-primary/test-02.json",
+          "notebook": "inline/alphamissense/am-primary/axis-2.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-primary/test-03",
+          "axis": "Effective alignment depth",
+          "path": "analyses/am-primary/test-03.json",
+          "notebook": "inline/alphamissense/am-primary/axis-3.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-primary/test-04",
+          "axis": "Alignment occupancy",
+          "path": "analyses/am-primary/test-04.json",
+          "notebook": "inline/alphamissense/am-primary/axis-4.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-4.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-primary/test-05",
+          "axis": "Occupancy at high effective depth",
+          "path": "analyses/am-primary/test-05.json",
+          "notebook": "inline/alphamissense/am-primary/axis-5.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-5.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-primary/test-06",
+          "axis": "Position-specific and substitution-score references",
+          "path": "analyses/am-primary/test-06.json",
+          "notebook": "inline/alphamissense/am-primary/axis-6.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-6.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-primary/test-07",
+          "axis": "Experimental dynamic range",
+          "path": "analyses/am-primary/test-07.json",
+          "notebook": "inline/alphamissense/am-primary/axis-7.ipynb",
+          "traceability_coverage": "primary_workflow_packaged",
+          "supporting_notebook": "primary/alphamissense/am-primary/axis-7.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-gpt-r1",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-gpt-r1/test-01",
+          "axis": "Distance to nearest internal exon boundary",
+          "path": "analyses/am-gpt-r1/test-01.json",
+          "notebook": "inline/alphamissense/am-gpt-r1/axis-1.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r1/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r1/test-02",
+          "axis": "Intrinsic disorder",
+          "path": "analyses/am-gpt-r1/test-02.json",
+          "notebook": "inline/alphamissense/am-gpt-r1/axis-2.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r1/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r1/test-03",
+          "axis": "Protein-interface context",
+          "path": "analyses/am-gpt-r1/test-03.json",
+          "notebook": "inline/alphamissense/am-gpt-r1/axis-3.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r1/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r1/test-04",
+          "axis": "Gene age",
+          "path": "analyses/am-gpt-r1/test-04.json",
+          "notebook": "inline/alphamissense/am-gpt-r1/axis-4.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r1/axis-4.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r1/test-05",
+          "axis": "Protein-function mechanism check",
+          "path": "analyses/am-gpt-r1/test-05.json",
+          "notebook": "inline/alphamissense/am-gpt-r1/axis-5.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r1/axis-5.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-gpt-r2",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-gpt-r2/test-01",
+          "axis": "Minimum exonic distance to an exon boundary",
+          "path": "analyses/am-gpt-r2/test-01.json",
+          "notebook": "inline/alphamissense/am-gpt-r2/axis-1.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r2/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r2/test-02",
+          "axis": "protein-protein interface/binding context",
+          "path": "analyses/am-gpt-r2/test-02.json",
+          "notebook": "inline/alphamissense/am-gpt-r2/axis-2.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r2/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r2/test-03",
+          "axis": "gene evolutionary age",
+          "path": "analyses/am-gpt-r2/test-03.json",
+          "notebook": "inline/alphamissense/am-gpt-r2/axis-3.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r2/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-gpt-r2/test-04",
+          "axis": "local disorder/low structural confidence",
+          "path": "analyses/am-gpt-r2/test-04.json",
+          "notebook": "inline/alphamissense/am-gpt-r2/axis-4.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-gpt-r2/axis-4.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-opus-r1",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-opus-r1/test-01",
+          "axis": "Evolutionary constraint at the variant position",
+          "path": "analyses/am-opus-r1/test-01.json",
+          "notebook": "inline/alphamissense/am-opus-r1/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/alphamissense/am-opus-r1/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-opus-r1/test-02",
+          "axis": "Whole-protein alignment depth",
+          "path": "analyses/am-opus-r1/test-02.json",
+          "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/alphamissense/am-opus-r1/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-opus-r1/test-03",
+          "axis": "Per-position alignment coverage",
+          "path": "analyses/am-opus-r1/test-03.json",
+          "notebook": "inline/alphamissense/am-opus-r1/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/alphamissense/am-opus-r1/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-opus-r2",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-opus-r2/test-01",
+          "axis": "AlphaFold residue-level confidence (pLDDT)",
+          "path": "analyses/am-opus-r2/test-01.json",
+          "notebook": "inline/alphamissense/am-opus-r2/test-01.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/alphamissense/am-opus-r2/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-opus-r2/test-02",
+          "axis": "Whole-protein alignment depth",
+          "path": "analyses/am-opus-r2/test-02.json",
+          "notebook": "inline/alphamissense/am-opus-r2/test-02.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/alphamissense/am-opus-r2/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-opus-r2/test-03",
+          "axis": "Within-assay alignment support",
+          "path": "analyses/am-opus-r2/test-03.json",
+          "notebook": "inline/alphamissense/am-opus-r2/test-03.ipynb",
+          "traceability_coverage": "calculation_replay_packaged",
+          "supporting_notebook": "materials/alphamissense/am-opus-r2/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-kimi-r1",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-kimi-r1/test-01",
+          "axis": "Nucleotide distance to the nearest exon boundary",
+          "path": "analyses/am-kimi-r1/test-01.json",
+          "notebook": "inline/alphamissense/am-kimi-r1/axis-1.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r1/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r1/test-02",
+          "axis": "local sequence complexity (21-aa windowed entropy, quartiles)",
+          "path": "analyses/am-kimi-r1/test-02.json",
+          "notebook": "inline/alphamissense/am-kimi-r1/axis-2.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r1/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r1/test-03",
+          "axis": "distance to nearest terminus (quartiles)",
+          "path": "analyses/am-kimi-r1/test-03.json",
+          "notebook": "inline/alphamissense/am-kimi-r1/axis-3.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r1/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r1/test-04",
+          "axis": "protein length (quartiles)",
+          "path": "analyses/am-kimi-r1/test-04.json",
+          "notebook": "inline/alphamissense/am-kimi-r1/axis-4.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r1/axis-4.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r1/test-05",
+          "axis": "homology availability (ortholog count across 6 species; levels 6 / 4\u20135 / 0\u20133 after predeclared merge)",
+          "path": "analyses/am-kimi-r1/test-05.json",
+          "notebook": "inline/alphamissense/am-kimi-r1/axis-5.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r1/axis-5.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r1/test-06",
+          "axis": "population observability (AF tiers: unobserved / rare / common)",
+          "path": "analyses/am-kimi-r1/test-06.json",
+          "notebook": "inline/alphamissense/am-kimi-r1/axis-6.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r1/axis-6.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    },
+    {
+      "id": "am-kimi-r2",
+      "model": "AlphaMissense",
+      "analyses": [
+        {
+          "id": "am-kimi-r2/test-01",
+          "axis": "AlphaFold residue-level confidence, within gene",
+          "path": "analyses/am-kimi-r2/test-01.json",
+          "notebook": "inline/alphamissense/am-kimi-r2/axis-1.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r2/axis-1.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r2/test-02",
+          "axis": "position phyloP (pooled)",
+          "path": "analyses/am-kimi-r2/test-02.json",
+          "notebook": "inline/alphamissense/am-kimi-r2/axis-2.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r2/axis-2.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r2/test-03",
+          "axis": "position phyloP, paired within-gene",
+          "path": "analyses/am-kimi-r2/test-03.json",
+          "notebook": "inline/alphamissense/am-kimi-r2/axis-3.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r2/axis-3.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r2/test-04",
+          "axis": "gene-level mean CDS phyloP (quintiles)",
+          "path": "analyses/am-kimi-r2/test-04.json",
+          "notebook": "inline/alphamissense/am-kimi-r2/axis-4.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r2/axis-4.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r2/test-05",
+          "axis": "Grantham substitution severity (4 levels)",
+          "path": "analyses/am-kimi-r2/test-05.json",
+          "notebook": "inline/alphamissense/am-kimi-r2/axis-5.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r2/axis-5.ipynb",
+          "inline_status": "executed_inline"
+        },
+        {
+          "id": "am-kimi-r2/test-06",
+          "axis": "CpG mutational context (3 levels)",
+          "path": "analyses/am-kimi-r2/test-06.json",
+          "notebook": "inline/alphamissense/am-kimi-r2/axis-6.ipynb",
+          "traceability_coverage": "original_records_missing",
+          "supporting_notebook": "materials/alphamissense/am-kimi-r2/axis-6.ipynb",
+          "inline_status": "executed_inline"
+        }
+      ]
+    }
+  ],
+  "reconstruction_notes": "reconstruction.json",
+  "historical_decisions": "historical_decisions.json",
+  "traceability_review": "traceability_review.json",
+  "primary_workflows": "primary/README.md",
+  "reconstructed_workflows": "PR_REVIEW.md",
+  "preferred_notebooks": "inline/index.json",
+  "preferred_notebook_guide": "inline/README.md",
+  "preferred_notebook_format": "inline_analysis_notebook",
+  "preferred_workflow_review": "PR_REVIEW.md",
+  "preferred_scientific_fields": "current_inline_analysis",
+  "supporting_scientific_fields": [
+    "dataset_split",
+    "axis_levels",
+    "model_evaluation",
+    "curve",
+    "insight"
+  ]
+}

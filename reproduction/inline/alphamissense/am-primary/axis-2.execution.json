@@ -1,0 +1,101 @@
+{
+  "analysis_id": "am-primary/test-02",
+  "notebook": "inline/alphamissense/am-primary/axis-2.ipynb",
+  "html": "inline/alphamissense/am-primary/axis-2.html",
+  "completed": true,
+  "host": "exxact05.broadinstitute.org",
+  "code_cells": 7,
+  "executed_cells": 7,
+  "errors": 0,
+  "notebook_sha256": "ccaaefc48b05dafac08f89accbbeac814490b80be7891b540def965d65682d00",
+  "html_sha256": "9512b62885a8127612e1b3eca1c144901733592081004c2fb4c92d256e3777c3",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data acquisition",
+      "markdown_cell": 0,
+      "code_cells": [
+        1,
+        2
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Raw processing",
+      "markdown_cell": 3,
+      "code_cells": [
+        4
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis and levels",
+      "markdown_cell": 5,
+      "code_cells": [
+        6
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Released model results and reference",
+      "markdown_cell": 7,
+      "code_cells": [
+        8
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 9,
+      "code_cells": [
+        10
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. Result and decision",
+      "markdown_cell": 11,
+      "code_cells": [
+        12
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "2a33d2b9b11fc64e6f9f19017689a8656037070d633ce17fdddc53ab6ee9b3b1",
+  "execution_evidence_entry_id": "am-primary/axis-2",
+  "embedded_figures": 1,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      12
+    ]
+  },
+  "input_manifests": [],
+  "elapsed_seconds": 140.87886142730713,
+  "python": "/ewsc/yektefai/spectra_runs/alphamissense_nonprimary_reconstruction_20261109/.venv/bin/python",
+  "calculation_evidence": [
+    {
+      "path": "inline/alphamissense/am-primary/axis-2-evidence/execution.json",
+      "sha256": "c7baf11f2aeb3a373b117621c9b06eb45273339ef3aa54e5eee9c6ac40118dd8"
+    }
+  ],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/am-primary-test-02.previous-execution.json",
+      "sha256": "d4f74db09b7b052248a7706405985727c1c934285a39547d79c2dd7d9d955752"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/am-primary-test-02.revision.json",
+      "sha256": "e44e214732a17b7dcc180d89308fb200141ca29fcf2ee2bf28e449d01a6a09d0"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

@@ -1,0 +1,104 @@
+{
+  "analysis_id": "state-codex-r1/test-03",
+  "notebook": "inline/state/state-codex-r1/test-03.ipynb",
+  "html": "inline/state/state-codex-r1/test-03.html",
+  "completed": true,
+  "host": "exxact05",
+  "code_cells": 17,
+  "executed_cells": 17,
+  "errors": 0,
+  "notebook_sha256": "49628ff168669e3eac7f0bd60cf4a2c1f3125675c555189eea2259d9c2055ac7",
+  "html_sha256": "dd06c23fc8ff6bc8f2497290c4761d61e04d87f642b2bd757ad3b0f3859c0ce5",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source and acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 5,
+      "code_cells": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 10,
+      "code_cells": [
+        11,
+        12
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results and released scores",
+      "markdown_cell": 13,
+      "code_cells": [
+        14,
+        15
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 16,
+      "code_cells": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. What the agent decided, and why",
+      "markdown_cell": 22,
+      "code_cells": [
+        23
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "7bc06c3bd0bd7bdc627730de234c8fe3c095610c5f95c7304c7ceef24ede9ee5",
+  "execution_evidence_entry_id": "state-codex-r1/test-03",
+  "embedded_figures": 1,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      23
+    ]
+  },
+  "input_manifests": [],
+  "calculation_evidence": [],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/state-codex-r1-test-03.previous-execution.json",
+      "sha256": "e5be50b61f8408bbade3050721b9a00fd174d990b75e64c655b142fb12bada24"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/state-codex-r1-test-03.revision.json",
+      "sha256": "7a6e6c8c9e64e1dae881d07e60ba8e5dea815bda25b7ae8c2076f83e245ccd75"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

@@ -1,0 +1,444 @@
+{
+  "id": "state-codex-r2/test-04",
+  "investigation": "state-codex-r2",
+  "model": "STATE",
+  "axis": "Sampling support, prospective dose displacement and checkpoint sensitivity",
+  "dataset_split": {
+    "description": "Verified original public data and released STATE outputs; real source rows processed into axes, individual measurements and original screening diagnostics.",
+    "input_inventory": "reconstructed/state-codex-r2/methods/sources.json",
+    "source_manifest": "reconstructed/state-codex-r2/methods/sources.json",
+    "legacy_input_inventory": "inputs/state.json",
+    "public_sources": [],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "state-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0,
+      "implementation": "legacy_implementation"
+    },
+    "source_access_evidence": "reconstructed/state-codex-r2/execution_evidence/download_receipt.json",
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "Secondary prespecified tests on the same Tahoe prospective aggregation.",
+    "calculation": "Source-derived features, frozen levels and cohort eligibility are computed in notebook stages3–4.",
+    "code": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Original official released condition scores and individual DE rows, with source-calculated references and controls where originally performed; unscored candidates retain stopping diagnostics.",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "Original investigation used pinned public STATE releases; no target-weight changes in this reconstruction.",
+      "comparators": []
+    },
+    "code": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Actual individual-row regressions, paired/cluster bootstraps, curves and original sensitivity controls are recalculated. Original unscored candidates display computed eligibility/design diagnostics.",
+    "code": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Historical reported decisions remain attributed. Recalculated values and explicit numerical differences are shown separately; A9 does not numerically reproduce.",
+    "code": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "Actual public-source calculations executed on exxact05. Original computational helpers were not recovered; reconstructed implementations are linked to retained frozen definitions.",
+    "Original released STATE outputs are scored and analyzed; fresh neural inference was not part of this investigation.",
+    "Historical reports and aggregate outcomes are comparison targets and stopping evidence, not calculation inputs. Numerical discrepancies are retained without parameter or input tuning.",
+    "Originally unscored candidates show acquisition, eligibility and design diagnostics; no new performance experiment is invented.",
+    "A3/A5/A6 originally stopped before scoring. Actual input axes and closure diagnostics are generated, with no invented outcome curves.",
+    "A9 was an actual measured investigation; it is recalculated, but the reconstructed metadata aggregation yields different estimates, shown alongside original evidence."
+  ],
+  "implementation": {
+    "format": "source_workflow_notebook",
+    "notebook": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb",
+    "script": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.py",
+    "html": "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.html",
+    "supporting_code": "reconstructed/state-codex-r2/supporting_code.json",
+    "published_notebook_sha256": "8c1e9bea020d2df2f70dd418f1317d22bdd397913502fb64baf5c165a2c1401b",
+    "published_script_sha256": "a78fb6a76db63016dd6ddd6fd904595cfd272e549cdec9343c640093d7af8d9e",
+    "cell_locations": [
+      {
+        "notebook_cell": 2,
+        "start_line": 1,
+        "end_line": 19
+      },
+      {
+        "notebook_cell": 4,
+        "start_line": 22,
+        "end_line": 27
+      },
+      {
+        "notebook_cell": 6,
+        "start_line": 30,
+        "end_line": 33
+      },
+      {
+        "notebook_cell": 8,
+        "start_line": 36,
+        "end_line": 40
+      },
+      {
+        "notebook_cell": 10,
+        "start_line": 43,
+        "end_line": 46
+      },
+      {
+        "notebook_cell": 12,
+        "start_line": 49,
+        "end_line": 55
+      },
+      {
+        "notebook_cell": 14,
+        "start_line": 58,
+        "end_line": 60
+      }
+    ],
+    "saved_code_cells": 7,
+    "saved_error_outputs": 0,
+    "changes": [
+      "Default Run All recalculates source-derived values and original analyses or stopping diagnostics.",
+      "Original computational helpers reconstructed from frozen definitions; differences and missing partial-work artifacts are explicit.",
+      "Legacy exports and their upstream execution report preserved."
+    ]
+  },
+  "requested_model": "STATE",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "state-codex-r2/test-04",
+    "disposition": "unresolved",
+    "result": "The underlying input aggregation was incomplete. These reserve tests were not scored.",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "source_workflow_reconstructed",
+    "review": "traceability_review.json",
+    "record_id": "state-codex-r2/test-04",
+    "scope": "Original calculations and stopping diagnostics, with explicitly reconstructed methods; no scientific re-adjudication."
+  },
+  "legacy_implementation": {
+    "notebook": "materials/state/notebooks/state-codex-r2/test-04.ipynb",
+    "script": "materials/state/notebooks/state-codex-r2/test-04.py",
+    "supporting_code": "code/state.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 35
+      },
+      {
+        "notebook_cell": 2,
+        "start_line": 36,
+        "end_line": 51
+      },
+      {
+        "notebook_cell": 3,
+        "start_line": 52,
+        "end_line": 55
+      }
+    ],
+    "original_notebook_sha256": "df0dc7ce4c5e717e55b03da9624851901ffc3f7bef23b0899f5165a2675c9052",
+    "published_notebook_sha256": "01b2bda86757b186ff4526bca4673436f17543c95f63ab4d8ad967d32737eac2",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "File checks use the published data and code hashes, including redacted provenance files.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 4,
+    "saved_error_outputs": 0
+  },
+  "legacy_dataset_split": {
+    "description": "The report survives, but the exact sample-level table needed for this test was not recovered.",
+    "input_inventory": "inputs/state.json",
+    "public_sources": [
+      "state-score-001",
+      "state-score-002",
+      "state-score-003",
+      "state-score-004",
+      "state-score-005",
+      "state-score-006",
+      "state-score-007",
+      "state-score-008",
+      "state-score-009",
+      "state-score-010",
+      "state-score-011",
+      "state-score-012",
+      "state-score-013",
+      "state-score-014",
+      "state-score-015",
+      "state-score-016",
+      "state-score-017",
+      "state-score-018",
+      "state-score-019",
+      "state-score-020",
+      "state-score-021",
+      "state-score-022",
+      "state-score-023",
+      "state-score-024",
+      "state-score-025",
+      "state-score-026",
+      "state-score-027",
+      "state-score-028",
+      "state-score-029",
+      "state-score-030",
+      "state-score-031",
+      "state-score-032",
+      "state-score-033",
+      "state-score-034",
+      "state-score-035",
+      "state-score-036",
+      "state-score-037",
+      "state-score-038",
+      "state-score-039",
+      "state-score-040",
+      "state-score-041",
+      "state-score-042",
+      "state-score-043",
+      "state-score-044",
+      "state-score-045",
+      "state-score-046",
+      "state-score-047",
+      "state-score-048",
+      "state-score-049",
+      "state-score-050",
+      "state-score-051",
+      "state-score-052",
+      "state-score-053",
+      "state-score-054",
+      "state-score-055",
+      "state-code",
+      "reactome",
+      "hgnc",
+      "go-annotations",
+      "go-ontology",
+      "wikipathways",
+      "kegg",
+      "state-retained-inputs"
+    ],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "state-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    }
+  },
+  "legacy_reconstruction_notes": [
+    "Pre-cleanup workspace /path/to/audit-home/codex_spectra_audits_v2/STATE, including per-sample data and exact analysis scripts.",
+    "Original axis input features and level-assignment outputs.",
+    "Original individual predictions/observations and matched reference outputs."
+  ],
+  "workflow_reconstruction": {
+    "traceability": "reconstructed/state-codex-r2/traceability.json",
+    "stages": {
+      "data": [
+        "reconstructed/state-codex-r2/methods/sources.json",
+        "reconstructed/state-codex-r2/methods/acquire.py",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-2"
+      ],
+      "processing": [
+        "reconstructed/state-codex-r2/methods/tahoe.py",
+        "reconstructed/state-codex-r2/methods/closures.py",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-4"
+      ],
+      "axis": [
+        "reconstructed/state-codex-r2/computed/closures/secondary_input_axes.csv",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-6"
+      ],
+      "levels": [
+        "reconstructed/state-codex-r2/computed/closures/support_levels.csv",
+        "reconstructed/state-codex-r2/computed/tahoe/A9_units.csv",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-8"
+      ],
+      "evaluation": [
+        "reconstructed/state-codex-r2/computed/closures/closure_diagnostics.json",
+        "reconstructed/state-codex-r2/computed/tahoe/A9_units.csv",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-10"
+      ],
+      "curve": [
+        "reconstructed/state-codex-r2/computed/tahoe/A9_summary.json",
+        "reconstructed/state-codex-r2/computed/figures/A9_curve.png",
+        "reconstructed/state-codex-r2/computed/closures/closure_diagnostics.json",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-12"
+      ],
+      "decision": [
+        "reconstructed/state-codex-r2/originals/REPORT.md",
+        "reconstructed/state-codex-r2/originals/supporting/audit/candidate_axis_ledger.csv",
+        "reconstructed/state-codex-r2/notebooks/04-state-codex-r2-secondary.ipynb#cell-14"
+      ]
+    },
+    "execution_evidence": "reconstructed/state-codex-r2/notebooks/NOTEBOOK_VALIDATION.json",
+    "package_manifest": "reconstructed/state-codex-r2/PACKAGE_MANIFEST.json",
+    "pipeline_execution_evidence": "reconstructed/state-codex-r2/execution_evidence/04-state-codex-r2-secondary_pipeline.json",
+    "stage_execution_evidence": [
+      {
+        "path": "reconstructed/state-codex-r2/execution_evidence/04-state-codex-r2-secondary/tahoe_analysis_receipt.json",
+        "sha256": "402729efd1d82897c94aef14f6609dd366f152f0cdbe7cc732d170d9001c7a10"
+      },
+      {
+        "path": "reconstructed/state-codex-r2/execution_evidence/04-state-codex-r2-secondary/closures_receipt.json",
+        "sha256": "13d7fcf05c2e037cd6bedad327abaeb2c5bc64dfd0c045b714a703cc21e26fd4"
+      }
+    ],
+    "policy": "reconstructed/state-codex-r2/methods/METHODS.md"
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/state/state-codex-r2/test-04.ipynb",
+    "section": 5,
+    "code_cells": [
+      16
+    ],
+    "interpretation": {
+      "section": 6,
+      "markdown_cell": 17
+    },
+    "description": "Calculated results or eligibility diagnostics in section 5; reconstructed interpretation in section 6. The final execution receipt is not a scientific result."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/state/state-codex-r2/test-04.ipynb",
+    "html": "inline/state/state-codex-r2/test-04.html",
+    "execution_evidence": "inline/state/state-codex-r2/test-04.execution.json",
+    "published_notebook_sha256": "e2bb43129c0599bf6c9da1bdb083726b1816e18a54bc3d4d55e2445fea036b10",
+    "published_html_sha256": "38a0c57ddaf46663008a327357863d3dc0466a57b9d75dd905530734db498eaa",
+    "code_cells": 9,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source and acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 5,
+        "code_cells": [
+          7,
+          8
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 9,
+        "code_cells": [
+          10,
+          12
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results and released scores",
+        "markdown_cell": 13,
+        "code_cells": []
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 15,
+        "code_cells": [
+          16
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. What the agent decided, and why",
+        "markdown_cell": 17,
+        "code_cells": [
+          18
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 5,
+      "code_cells": [
+        16
+      ],
+      "interpretation": {
+        "section": 6,
+        "markdown_cell": 17
+      }
+    },
+    "status": "executed_inline",
+    "presentation_revision": {
+      "kind": "markdown_and_navigation_only",
+      "scientific_reexecution": false,
+      "code_and_outputs_unchanged": true,
+      "original_execution_evidence": {
+        "path": "corrections/state/state-codex-r2-test-04.original-execution.json",
+        "sha256": "9d2f7c6782d305759751dfdbda38854a70d5ddb939a14bc07a6a7e18515e30e4"
+      },
+      "correction_record": {
+        "path": "corrections/state/state-codex-r2-test-04.presentation-revision.json",
+        "sha256": "f789321f5c95d01b2d1e5af550054d2be0b577b9b5ecbd2e044b7da46ddb373e"
+      }
+    }
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/state/state-codex-r2/test-04.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/state/state-codex-r2/test-04.execution.json",
+    "notebook_sha256": "e2bb43129c0599bf6c9da1bdb083726b1816e18a54bc3d4d55e2445fea036b10",
+    "result_location": {
+      "notebook": "inline/state/state-codex-r2/test-04.ipynb",
+      "section": 5,
+      "code_cells": [
+        16
+      ],
+      "interpretation": {
+        "section": 6,
+        "markdown_cell": 17
+      },
+      "description": "Calculated results or eligibility diagnostics in section 5; reconstructed interpretation in section 6. The final execution receipt is not a scientific result."
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/state-codex-r2-test-04.revision.json"
+    }
+  }
+}

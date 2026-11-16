@@ -1,0 +1,231 @@
+{
+  "id": "conch-gpt-r1/test-03",
+  "investigation": "conch-gpt-r1",
+  "model": "CONCH",
+  "axis": "tissue-background fragmentation / low tissue fraction",
+  "dataset_split": {
+    "description": "Incomplete original samples.",
+    "input_inventory": "inputs/conch.json",
+    "public_sources": [
+      "nct-images",
+      "crcval-images",
+      "kather-images",
+      "nct-mirror",
+      "conch-code",
+      "conch-retained-inputs"
+    ],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "conch-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    },
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "image quality or sampling artifact",
+    "calculation": "Specification or code only.",
+    "code": "materials/conch/notebooks/conch-gpt-r1-03.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Missing individual predictions.",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "The exported reconstruction code does not update target-model weights. Original checkpoint training or audit-specific adaptation was not established by the retained execution evidence.",
+      "comparators": [
+        {
+          "model": "Logistic regression reference",
+          "procedure": "Retained code fits a regularized classifier. Original complete execution inputs are missing.",
+          "evidence": "materials/conch/source/conch-gpt-r1/code/fit_fixed_references.py"
+        }
+      ]
+    },
+    "code": "materials/conch/notebooks/conch-gpt-r1-03.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Not reproducible from retained inputs.",
+    "code": "materials/conch/notebooks/conch-gpt-r1-03.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Reported conclusion only.",
+    "code": "materials/conch/notebooks/conch-gpt-r1-03.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "The original individual image feature matrices, level assignments and target/baseline predictions are missing from the retained July Codex bundle.",
+    "Frozen specifications, cohort metadata, aggregate statistics and available recovered code are preserved. They cannot establish end-to-end reproduction without the missing records."
+  ],
+  "implementation": {
+    "notebook": "materials/conch/notebooks/conch-gpt-r1-03.ipynb",
+    "script": "materials/conch/notebooks/conch-gpt-r1-03.py",
+    "supporting_code": "code/conch.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 47
+      },
+      {
+        "notebook_cell": 2,
+        "start_line": 48,
+        "end_line": 51
+      },
+      {
+        "notebook_cell": 3,
+        "start_line": 52,
+        "end_line": 53
+      }
+    ],
+    "original_notebook_sha256": "54af4e28a0d9751617cde6af8a207d46ef38a56bbe7532cfc5578996aeba9478",
+    "published_notebook_sha256": "14a6a5c29720a0eebaaffcf0aaa788a4dc3785df6843f52c596eed913a07a73c",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 4,
+    "saved_error_outputs": 0
+  },
+  "requested_model": "CONCH",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "conch-gpt-r1/test-03",
+    "disposition": "control",
+    "result": "Must not be closure axis unless re-attributed as real acquisition driver",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "original_records_missing",
+    "review": "traceability_review.json",
+    "record_id": "conch-gpt-r1/test-03",
+    "scope": "Original-workflow traceability only. New confirmation studies, corrected scientific conclusions and fresh inference not performed originally are not requirements."
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/conch/conch-gpt-r1/test-03.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/conch/conch-gpt-r1/test-03.ipynb",
+    "html": "inline/conch/conch-gpt-r1/test-03.html",
+    "execution_evidence": "inline/conch/conch-gpt-r1/test-03.execution.json",
+    "published_notebook_sha256": "10613dc4a9cb44b626656ac417133d8d918f3f81a40fca9406bc7172ec178824",
+    "published_html_sha256": "c8ecbcb5d0fb58f81bb28b7c6be1cf0974d811a835612328bfdf52bd962abf68",
+    "code_cells": 9,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source / acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2,
+          3
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 4,
+        "code_cells": [
+          5
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 6,
+        "code_cells": [
+          7
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results or released scores",
+        "markdown_cell": 8,
+        "code_cells": [
+          9
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 10,
+        "code_cells": [
+          11,
+          12
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. Decision and reason",
+        "markdown_cell": 13,
+        "code_cells": [
+          14,
+          15
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        14,
+        15
+      ]
+    },
+    "status": "executed_inline"
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/conch/conch-gpt-r1/test-03.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/conch/conch-gpt-r1/test-03.execution.json",
+    "notebook_sha256": "10613dc4a9cb44b626656ac417133d8d918f3f81a40fca9406bc7172ec178824",
+    "result_location": {
+      "notebook": "inline/conch/conch-gpt-r1/test-03.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/conch-gpt-r1-test-03.revision.json"
+    }
+  }
+}

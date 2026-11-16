@@ -1,0 +1,99 @@
+{
+  "analysis_id": "conch-gpt-r2/test-01",
+  "notebook": "inline/conch/conch-gpt-r2/test-01.ipynb",
+  "html": "inline/conch/conch-gpt-r2/test-01.html",
+  "completed": true,
+  "host": "exxact05.broadinstitute.org",
+  "code_cells": 8,
+  "executed_cells": 8,
+  "errors": 0,
+  "notebook_sha256": "4ae59d4d90010908f63e5f9223bdb2ab5378148a5f550da162acb337046ff6a2",
+  "html_sha256": "5383074851f3c50f7ca6cde39eebfac5b1a24f26b3f0a3915a5b51f6617cf105",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source / acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 4,
+      "code_cells": [
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 6,
+      "code_cells": [
+        8
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results or released scores",
+      "markdown_cell": 9,
+      "code_cells": [
+        10
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 11,
+      "code_cells": [
+        12
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. Decision and reason",
+      "markdown_cell": 13,
+      "code_cells": [
+        14,
+        15
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "020fcaaa8ba5404fdc6ce4a54fe9e6c0dbd4388b602f912905273503afb6d7f2",
+  "execution_evidence_entry_id": "conch-gpt-r2/test-01",
+  "embedded_figures": 2,
+  "checks": [
+    "published_artifacts_match_documented_presentation_revision",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      14,
+      15
+    ]
+  },
+  "input_manifests": [],
+  "elapsed_seconds": 703.3,
+  "python": "/ewsc/yektefai/spectra_runs/all_axes_inline_20261109/conch/.venv/bin/python",
+  "calculation_evidence": [],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/conch-gpt-r2-test-01.previous-execution.json",
+      "sha256": "c51c0c4317071c88e11388373568126db7fb211ef74d370e7ca260c6edb54627"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/conch-gpt-r2-test-01.revision.json",
+      "sha256": "4061df01384478449b284993f96fa56f8e943cc0d5bad96d43c29a224a811a6d"
+    }
+  },
+  "execution_scope": "Execution host, elapsed time, cell counts and calculation outputs describe the original artifact preserved in presentation_revision.original_execution_evidence. The published notebook and HTML include documented presentation changes only; no new full scientific execution was performed.",
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

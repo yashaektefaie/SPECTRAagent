@@ -1,0 +1,109 @@
+{
+  "analysis_id": "state-opus-r2/test-05",
+  "notebook": "inline/state/state-opus-r2/test-05.ipynb",
+  "html": "inline/state/state-opus-r2/test-05.html",
+  "completed": true,
+  "host": "Shreys-MacBook-Pro",
+  "python": "3.13.2",
+  "elapsed_seconds": 24.045562833780423,
+  "execution_scope": "selected_cells_reexecuted",
+  "code_cells": 13,
+  "executed_cells": 4,
+  "errors": 0,
+  "notebook_sha256": "64c8a72319c00ec070e38403b94df19e044eee39f1075982fd04e1c93f02b082",
+  "html_sha256": "ed50522f26517e4313f8dfff46826b7dc577bbfc6f8a454cc1bf8ee06548fe7b",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source and acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 4,
+      "code_cells": [
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 6,
+      "code_cells": [
+        7
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results and released scores",
+      "markdown_cell": 9,
+      "code_cells": [
+        10
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 11,
+      "code_cells": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. What the agent decided, and why",
+      "markdown_cell": 18,
+      "code_cells": [
+        20,
+        21
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      20,
+      21
+    ]
+  },
+  "embedded_figures": 2,
+  "checks": [
+    "scientific_revision_artifacts_and_executed_cell_hashes",
+    "unchanged_cells_match_archived_notebook",
+    "no_error_outputs",
+    "six_sections_and_inline_code"
+  ],
+  "scientific_revision": {
+    "schema_version": 1,
+    "scientific_reexecution": true,
+    "mode": "selected_cells",
+    "previous_execution_evidence": {
+      "path": "corrections/scientific_20261115/records/state-opus-r2-test-05.previous-execution.json",
+      "sha256": "51fcc7e91ba5701b098c02e78a7e3f29eabad09dca6c8157fa0af11daf193580",
+      "bytes": 2696
+    },
+    "original_notebook_snapshot": {
+      "path": "corrections/scientific_20261115/records/state-opus-r2-test-05.original.ipynb.gz",
+      "sha256": "6ad56a5893b6f97ad17715c7241d669b0c71fe39aab3981bb38ffe0aabbd6714",
+      "bytes": 63573,
+      "compression": "gzip",
+      "notebook_sha256": "4ad6c2702dfd912463ac3ddc3eec671a9566fc888b485aab1a6463beeffbf8e0"
+    },
+    "record": {
+      "path": "corrections/scientific_20261115/records/state-opus-r2-test-05.scientific-revision.json",
+      "sha256": "7fe696e9aa983f52e56c62038a62edb9696fa676ff926327d35809b2f50f456c",
+      "bytes": 16745
+    }
+  }
+}

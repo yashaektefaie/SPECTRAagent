@@ -1,0 +1,102 @@
+{
+  "analysis_id": "am-gpt-r1/test-04",
+  "notebook": "inline/alphamissense/am-gpt-r1/axis-4.ipynb",
+  "html": "inline/alphamissense/am-gpt-r1/axis-4.html",
+  "completed": true,
+  "host": "exxact05.broadinstitute.org",
+  "code_cells": 8,
+  "executed_cells": 8,
+  "errors": 0,
+  "notebook_sha256": "772e93672a9282ec57bcabc02e61cc3b9eb1126d6ff1e3ad92f1eee979db7936",
+  "html_sha256": "3b3455719392e7c7887856cb7f0af2fa011b2139897efaa76bf283905857ef31",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data acquisition",
+      "markdown_cell": 0,
+      "code_cells": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Raw processing",
+      "markdown_cell": 4,
+      "code_cells": [
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis and levels",
+      "markdown_cell": 6,
+      "code_cells": [
+        8
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results or released scores",
+      "markdown_cell": 9,
+      "code_cells": [
+        10
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Diagnostic curves and controls",
+      "markdown_cell": 11,
+      "code_cells": [
+        12
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. Decision and reason",
+      "markdown_cell": 13,
+      "code_cells": [
+        14
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "fa8fc3c440d7bf1ef67e3bf51936dcbdb083d1cba68c284031e5cfd30538b6cf",
+  "execution_evidence_entry_id": "am-gpt-r1/axis-4",
+  "embedded_figures": 1,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      14
+    ]
+  },
+  "input_manifests": [],
+  "elapsed_seconds": 6.084185361862183,
+  "python": "/ewsc/yektefai/spectra_runs/alphamissense_nonprimary_reconstruction_20261109/.venv/bin/python",
+  "calculation_evidence": [
+    {
+      "path": "inline/alphamissense/am-gpt-r1/axis-4-evidence/execution.json",
+      "sha256": "596755bf7620d2780a7f9d00ffe65b5263741b549f85a6d71817c682f49ab84c"
+    }
+  ],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/am-gpt-r1-test-04.previous-execution.json",
+      "sha256": "4cd1f0ab66802ee7a4b1be6501bb6ad073a69fd82f5f8fc43384824fd65bcbb5"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/am-gpt-r1-test-04.revision.json",
+      "sha256": "80bd38f23ffc09a85b2a6c53361026881cc544b7ca9f27c7590ff8c23d943cdf"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

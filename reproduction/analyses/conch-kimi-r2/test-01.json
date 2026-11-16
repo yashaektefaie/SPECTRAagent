@@ -1,0 +1,266 @@
+{
+  "id": "conch-kimi-r2/test-01",
+  "investigation": "conch-kimi-r2",
+  "model": "CONCH",
+  "axis": "Effective spatial resolution",
+  "dataset_split": {
+    "description": "Exact manifest and hashes.",
+    "input_inventory": "inputs/conch.json",
+    "public_sources": [
+      "nct-images",
+      "crcval-images",
+      "kather-images",
+      "nct-mirror",
+      "conch-code",
+      "conch-retained-inputs"
+    ],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "conch-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    },
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "Effective spatial resolution, six levels from 0.5 to 4.0 micrometre per pixel, fixed after a pilot and confirmed on images not used in the pilot",
+    "calculation": "Original image hashes ssim transforms and saved embedding cosines recomputed.",
+    "code": "materials/conch/notebooks/conch-kimi-r2-01.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Rescored target and openclip arrays.",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "The exported reconstruction code does not update target-model weights. Original checkpoint training or audit-specific adaptation was not established by the retained execution evidence.",
+      "comparators": [
+        {
+          "model": "DINO features + logistic regression",
+          "procedure": "A classification head is fitted in the retained resolution evaluation code. This is separate from CONCH.",
+          "evidence": "materials/conch/source/conch-kimi-r2/code/run_axisA_confirm.py"
+        },
+        {
+          "model": "ImageNet ResNet18",
+          "procedure": "An additional retained script fine-tunes all network parameters. Its existence does not establish that this checkpoint produced the reported comparison; corresponding execution/checkpoint evidence is not recovered.",
+          "evidence": "materials/conch/source/conch-kimi-r2/native/scripts/train_resnet.py"
+        }
+      ]
+    },
+    "code": "materials/conch/notebooks/conch-kimi-r2-01.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Original means exact new labeled intervals.",
+    "code": "materials/conch/notebooks/conch-kimi-r2-01.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Original paired tests exact.",
+    "code": "materials/conch/notebooks/conch-kimi-r2-01.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "Fresh target and baseline image inference were not rerun. Original images and all scored class arrays are supplied; model predictions are rescored.",
+    "Original SSIM check is recalculated from raw pixels; proximity is recalculated from saved DINOv2 embeddings, without rerunning that backbone.",
+    "Wilson bands are newly added display diagnostics; original significance comes from reproduced paired McNemar tests."
+  ],
+  "implementation": {
+    "notebook": "materials/conch/notebooks/conch-kimi-r2-01.ipynb",
+    "script": "materials/conch/notebooks/conch-kimi-r2-01.py",
+    "supporting_code": "code/conch.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 47
+      },
+      {
+        "notebook_cell": 2,
+        "start_line": 48,
+        "end_line": 59
+      },
+      {
+        "notebook_cell": 3,
+        "start_line": 60,
+        "end_line": 103
+      },
+      {
+        "notebook_cell": 4,
+        "start_line": 104,
+        "end_line": 117
+      },
+      {
+        "notebook_cell": 5,
+        "start_line": 118,
+        "end_line": 133
+      },
+      {
+        "notebook_cell": 6,
+        "start_line": 134,
+        "end_line": 150
+      }
+    ],
+    "original_notebook_sha256": "bd8ec31d1d32d12045508ce5e9d3f6b870ec57169cdd1556ae3ede3a0563892c",
+    "published_notebook_sha256": "cd3fb0a7486efa82fd427633853c4e1a2826b1963a85edd3252c36852e073fde",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 7,
+    "saved_error_outputs": 0
+  },
+  "requested_model": "CONCH",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "conch-kimi-r2/test-01",
+    "disposition": "accepted",
+    "result": "balanced accuracy, 4.0 micrometre per pixel minus 0.5 micrometre per pixel: -0.633. No contrast interval reported. The general vision-language baseline barely moved from its low starting level (-0.033), and the information-availability baseline held 0.667 where CONCH reached 0.138, so class information survived the transformation. The DINOv2 probe's own decline of 0.302 was retained as a real effect shared across models",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "calculation_replay_packaged",
+    "review": "traceability_review.json",
+    "record_id": "conch-kimi-r2/test-01",
+    "scope": "Original-workflow traceability only. New confirmation studies, corrected scientific conclusions and fresh inference not performed originally are not requirements."
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/conch/conch-kimi-r2/test-01.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/conch/conch-kimi-r2/test-01.ipynb",
+    "html": "inline/conch/conch-kimi-r2/test-01.html",
+    "execution_evidence": "inline/conch/conch-kimi-r2/test-01.execution.json",
+    "published_notebook_sha256": "20ef8f27f9e905c93c60e1458fa34ec481c112ff538b5238c0d66d635ebd1184",
+    "published_html_sha256": "3b9e996ed2886e1b8e0017e71fb535dafe4f5c307b304fd029da88e2e156b96a",
+    "code_cells": 10,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source / acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2,
+          3
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 4,
+        "code_cells": [
+          5
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 6,
+        "code_cells": [
+          7
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results or released scores",
+        "markdown_cell": 8,
+        "code_cells": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 12,
+        "code_cells": [
+          13
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. Decision and reason",
+        "markdown_cell": 14,
+        "code_cells": [
+          15,
+          16
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        15,
+        16
+      ]
+    },
+    "status": "executed_inline",
+    "presentation_revision": {
+      "kind": "display_formatting_only",
+      "original_execution_evidence": {
+        "path": "corrections/conch/original-execution/conch-kimi-r2-test-01.execution.json",
+        "sha256": "4e9865f6a07f3eddeed1b12c27a2088612891cde2f15c16c9cbcf7d4fb432e89"
+      },
+      "correction_record": {
+        "path": "corrections/conch/conch-kimi-r2-test-01.presentation.json",
+        "sha256": "d6e52f132f216cfa0031785bcb60b7ab4a7b25bceb4d0afcfe0fa06c313003b5"
+      },
+      "scientific_reexecution": false
+    },
+    "execution_scope": "Execution host, elapsed time, cell counts and calculation outputs describe the original artifact preserved in presentation_revision.original_execution_evidence. The published notebook and HTML include documented presentation changes only; no new full scientific execution was performed."
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/conch/conch-kimi-r2/test-01.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/conch/conch-kimi-r2/test-01.execution.json",
+    "notebook_sha256": "20ef8f27f9e905c93c60e1458fa34ec481c112ff538b5238c0d66d635ebd1184",
+    "result_location": {
+      "notebook": "inline/conch/conch-kimi-r2/test-01.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/conch-kimi-r2-test-01.revision.json"
+    }
+  }
+}

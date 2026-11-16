@@ -1,0 +1,93 @@
+{
+  "analysis_id": "conch-opus-r2/test-01",
+  "notebook": "inline/conch/conch-opus-r2/test-01.ipynb",
+  "html": "inline/conch/conch-opus-r2/test-01.html",
+  "completed": true,
+  "host": "exxact05",
+  "code_cells": 6,
+  "executed_cells": 6,
+  "errors": 0,
+  "notebook_sha256": "d12bb768b14aea9979871fb63a41d08f73e9d5e5277ab7c49c960cba5b6a083e",
+  "html_sha256": "4c12080498bf0862c479a8d2d1ea723a3e9ec492b826e1e6f949d97b6f65ee6f",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source/acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 3,
+      "code_cells": [
+        4
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 5,
+      "code_cells": [
+        6
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results or released scores",
+      "markdown_cell": 7,
+      "code_cells": [
+        8
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 9,
+      "code_cells": [
+        10
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. What the agent decided, and why",
+      "markdown_cell": 11,
+      "code_cells": [
+        12
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "2eb61db0223fc0fa09b5c41b565d01e989d3e68d43b1cab053da8c7fad536ea8",
+  "execution_evidence_entry_id": "conch-opus-r2/test-01",
+  "embedded_figures": 4,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      12
+    ]
+  },
+  "input_manifests": [],
+  "calculation_evidence": [],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/conch-opus-r2-test-01.previous-execution.json",
+      "sha256": "9b1f2bf588e6ea1fad86c6f1383ea87216c9d53deec798661e581467397d4ff9"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/conch-opus-r2-test-01.revision.json",
+      "sha256": "50f3a1d42f65f7c797f9490a281c7e5ff464739a3ebc75d51e8d3b58b867eb69"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

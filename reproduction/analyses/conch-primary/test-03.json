@@ -1,0 +1,472 @@
+{
+  "id": "conch-primary/test-03",
+  "investigation": "conch-primary",
+  "model": "CONCH",
+  "axis": "Texture-only reference distance",
+  "dataset_split": {
+    "description": "Original frozen records and source identities are preserved; packaged inputs and executable acquisition steps are documented in the linked recovery chain.",
+    "input_inventory": "primary/conch/PAYLOAD_MANIFEST.json",
+    "public_sources": [
+      "nct-images",
+      "crcval-images",
+      "kather-images",
+      "nct-mirror",
+      "conch-code",
+      "conch-retained-inputs"
+    ],
+    "sample_tables": [
+      {
+        "source_file": "source/conch-primary/confirmation.csv",
+        "source_sha256": "61bb1f4a5ddecca7f513f36181fd3fa58b01aa9985d0c1f523ff2f20a50a8829",
+        "path": "samples/conch/8ada4d43f40036a3.json.gz",
+        "sha256": "ecbe999d2ae87bbc6a544a6090d36049fda753c3c52d4bbbf1cc5864e646be20",
+        "rows": 1800,
+        "columns": [
+          "sample_id",
+          "label",
+          "label_name"
+        ]
+      },
+      {
+        "source_file": "source/conch-primary/discovery.csv",
+        "source_sha256": "e319ab919e3f0142a6e919b9d5521d784922accdf8f740b744e3f3d446307ed3",
+        "path": "samples/conch/f8987009a90dbeb6.json.gz",
+        "sha256": "eed108af9c0a0ff973e6fd3b664edd60b74d9f1ee30b976bed8634af1add5d99",
+        "rows": 7180,
+        "columns": [
+          "sample_id",
+          "label",
+          "label_name"
+        ]
+      },
+      {
+        "source_file": "source/shared/crcval_predictions.csv",
+        "source_sha256": "d0f00ee3904e1f5191c75267c04c42fc3b23ffd7e8bd1a0c0c7185f3bdc19852",
+        "path": "samples/conch/22b80e675660a6f9.json.gz",
+        "sha256": "5d13dcfd57b1baa3980b48ecfb7b964048c304655973dd7ca42e8ed2ef2b0093",
+        "rows": 7180,
+        "columns": [
+          "sample_id",
+          "image_path",
+          "label",
+          "label_name"
+        ]
+      }
+    ],
+    "public_inputs": {
+      "archive": "conch-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0,
+      "implementation": "legacy_implementation",
+      "scope": "Retained public-bundle notebook; the preferred primary notebook uses its own package bootstrap."
+    },
+    "legacy_input_inventory": "inputs/conch.json",
+    "recovered_workflow": "primary/conch/traceability.json",
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "Edge mean and variance, gray-level spread and entropy measure texture complexity relative to the reference. Six groups ordered by decreasing similarity to a class-balanced reference of 1,800 NCT-CRC-HE-100K tiles (200 per class).",
+    "calculation": "Original feature/level construction or explicitly preserved frozen memberships; exact source functions and inputs are linked in primary_recovery.stages.",
+    "code": "primary/conch/code/03-conch-primary.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Original target logits/labels and both follow-up panels are packaged. Pinned image acquisition, original CONCH scoring and analysis are connected in optional full-workflow mode.",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "The exported reconstruction code does not update target-model weights. Original checkpoint training or audit-specific adaptation was not established by the retained execution evidence.",
+      "comparators": []
+    },
+    "code": "primary/conch/code/03-conch-primary.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Original curves, controls and selection calculations are traceable to retained individual measurements. Any added display diagnostics are labelled separately; prescoring rejections retain their actual diagnostic.",
+    "code": "primary/conch/code/03-conch-primary.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Original comparisons and decision evidence are preserved. The historical decision is not reassigned from a new model run or an additional protocol review.",
+    "code": "primary/conch/code/03-conch-primary.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "The full target-image download and new CONCH inference route is connected but has not been executed during this integration. It requires the documented model access and environment.",
+    "The reconstructed reference matrix has been validated against original level assignments and comparator labels. Optional raw-pixel checks are distinguished from default retained-input replay."
+  ],
+  "implementation": {
+    "format": "recovered_historical_notebook",
+    "notebook": "primary/conch/notebooks/03-conch-primary.ipynb",
+    "script": "primary/conch/code/03-conch-primary.py",
+    "supporting_code": "code/primary-conch.json",
+    "published_notebook_sha256": "ab1a4e8db71f7b4b47f0952a24e1b5c4cf10ad0801806b0d959613a20a489ad0",
+    "published_script_sha256": "7608d99d2de06ae31bc0a367195e327018b837e0382d3044449941ca6ec50b7f",
+    "cell_locations": [
+      {
+        "notebook_cell": 3,
+        "start_line": 1,
+        "end_line": 14
+      },
+      {
+        "notebook_cell": 5,
+        "start_line": 15,
+        "end_line": 49
+      },
+      {
+        "notebook_cell": 6,
+        "start_line": 50,
+        "end_line": 71
+      },
+      {
+        "notebook_cell": 7,
+        "start_line": 72,
+        "end_line": 102
+      },
+      {
+        "notebook_cell": 8,
+        "start_line": 103,
+        "end_line": 118
+      },
+      {
+        "notebook_cell": 10,
+        "start_line": 119,
+        "end_line": 146
+      },
+      {
+        "notebook_cell": 13,
+        "start_line": 147,
+        "end_line": 158
+      },
+      {
+        "notebook_cell": 14,
+        "start_line": 159,
+        "end_line": 190
+      },
+      {
+        "notebook_cell": 17,
+        "start_line": 191,
+        "end_line": 219
+      },
+      {
+        "notebook_cell": 19,
+        "start_line": 220,
+        "end_line": 225
+      },
+      {
+        "notebook_cell": 21,
+        "start_line": 226,
+        "end_line": 234
+      },
+      {
+        "notebook_cell": 22,
+        "start_line": 235,
+        "end_line": 242
+      },
+      {
+        "notebook_cell": 24,
+        "start_line": 243,
+        "end_line": 247
+      },
+      {
+        "notebook_cell": 25,
+        "start_line": 248,
+        "end_line": 252
+      },
+      {
+        "notebook_cell": 28,
+        "start_line": 253,
+        "end_line": 264
+      }
+    ],
+    "saved_code_cells": 15,
+    "saved_error_outputs": 0,
+    "saved_figures": 1,
+    "changes": [
+      "Recovered original inputs and programs are packaged or acquired with content checks.",
+      "Markdown, original decisions and selected historical outputs are retained.",
+      "Default replay and optional full raw-data/model execution are explicitly distinguished."
+    ]
+  },
+  "requested_model": "CONCH",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "conch-primary/test-03",
+    "disposition": "unresolved",
+    "result": "Frozen and scored as a candidate. No separate texture-only confirmation was reported in this investigation.",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "legacy_implementation": {
+    "notebook": "materials/conch/notebooks/conch-primary-03.ipynb",
+    "script": "materials/conch/notebooks/conch-primary-03.py",
+    "supporting_code": "code/conch.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 47
+      },
+      {
+        "notebook_cell": 2,
+        "start_line": 48,
+        "end_line": 59
+      },
+      {
+        "notebook_cell": 3,
+        "start_line": 60,
+        "end_line": 65
+      },
+      {
+        "notebook_cell": 4,
+        "start_line": 66,
+        "end_line": 77
+      },
+      {
+        "notebook_cell": 5,
+        "start_line": 78,
+        "end_line": 87
+      }
+    ],
+    "original_notebook_sha256": "347d0295c6b68e6278397fa26223dd0672378229cd04542d84c33353a9944817",
+    "published_notebook_sha256": "9f95f37c85c6d9e0abdf5b333a6b271acc4c2d71f3c9b17a3af4e9a9084e98f3",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 6,
+    "saved_error_outputs": 0
+  },
+  "legacy_reconstruction_notes": [
+    "Original prospective reference feature matrix and source code assigning axis values/levels were not recovered. Axis step is retained evidence, not recomputed.",
+    "Fresh inference and original raw-image feature extraction are not rerun. Original confirmation target predicted labels/logits and raw image identity mapping are missing; only per-image correctness remains.",
+    "The confidence intervals in this repair are newly recomputed diagnostics, clearly labeled."
+  ],
+  "primary_recovery": {
+    "package": "primary/conch",
+    "traceability": "primary/conch/traceability.json",
+    "record_id": "conch-primary/test-03",
+    "evidence_paths_relative_to": "primary/conch",
+    "stages": {
+      "data": {
+        "exact_derived_payloads": [
+          "payload/data/discovery.csv.gz",
+          "payload/data/nct_reference_features.reconstructed.csv.gz"
+        ],
+        "checksums": "PAYLOAD_MANIFEST.json",
+        "materialization": "bootstrap_replay.py",
+        "original_image_ids_and_reference_sampling": [
+          "payload/data/reference_reconstruction/identities.json.gz",
+          "data/reference_reconstruction/provenance.json"
+        ],
+        "raw_acquisition": [
+          "original_pipeline.py",
+          "acquire_original_inputs.py",
+          "reconstruct_reference.py"
+        ],
+        "dataset_revision": "97765ecb14bf11ce7bb8779a1097d187844a67cb",
+        "target_rows": {
+          "discovery": 7180
+        },
+        "reference_rows": 1800
+      },
+      "processing": {
+        "source": "originals/scripts/build_crc_candidate_table.py",
+        "functions": [
+          "image_features",
+          "build_crc_features",
+          "build_nct_reference_features"
+        ],
+        "reference_reconstruction": "reconstruct_reference.py",
+        "exact_original_script_provenance": "originals/script_provenance.json",
+        "execution_adapter": "run_original_stage.py",
+        "scope": "67 prospective RGB/HSV/intensity/edge/entropy/tissue features, computed without model outcomes"
+      },
+      "axis": {
+        "name": "nct_texture_complexity_proximity",
+        "source": "originals/scripts/freeze_axes.py",
+        "functions": [
+          "feature_columns",
+          "zscore",
+          "mean_knn_distance",
+          "main"
+        ],
+        "interpretation": "Texture-only proximity"
+      },
+      "levels": {
+        "source": "originals/scripts/freeze_axes.py",
+        "function": "assign_similarity_levels",
+        "discovery_levels": 6,
+        "ordering": "level 1 highest similarity; rank/quantile equal-frequency groups",
+        "all_four_axis_levels_recomputed": true
+      },
+      "evaluation": {
+        "target_source": "originals/scripts/score_conch_crc_val.py",
+        "target_functions": [
+          "load_crc_prompts",
+          "main"
+        ],
+        "source_revision": "141cc09c7d4ff33d8eda562bd75169b457f71a62",
+        "checkpoint_revision": "f9ca9f877171a28ade80228fb195ac5d79003357",
+        "prompt": "prompts/crc100k_prompts_all_per_class.json, set0, ordered ADI BACK DEB LYM MUC MUS NORM STR TUM",
+        "baseline_source": "originals/scripts/analyze_spc.py",
+        "baseline_methods": [
+          "standardized nearest centroid",
+          "standardized LogisticRegression(C=1,lbfgs,max_iter=1000,random_state=0)"
+        ],
+        "default_execution": "Retained per-image nine-class logits/probabilities/labels; original reference classifiers refit. No neural inference in portable default.",
+        "full_execution": "RUN_ORIGINAL_WORKFLOW executes acquired raw images through the original scoring scripts and generated scores feed all curves.",
+        "full_raw_to_model_run_executed_during_integration": false
+      },
+      "curve": {
+        "aggregation": "originals/scripts/analyze_spc.py",
+        "functions": [
+          "metrics",
+          "metric_by_level",
+          "class_adjusted_residual_by_level",
+          "stable_class_macro"
+        ],
+        "historical_metric_summary": "originals/run/artifacts/spc_analysis/spc_summary.json",
+        "notebook_plots": "selected individual score-table values -> plot_axis -> saved figure",
+        "comparisons": [
+          "CONCH",
+          "fixed centroid",
+          "fixed logistic",
+          "class composition and within-class controls"
+        ]
+      },
+      "decision": {
+        "text": "Secondary screen; no separate accepted/rejected verdict in original final report; not selected.",
+        "source": "originals/agent_determinations.json",
+        "native_session_lines": [
+          627,
+          632,
+          713
+        ],
+        "final_report": "originals/run/final_report.md",
+        "scope": "Original agent determination, not newly assigned acceptance criteria"
+      }
+    }
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/conch/conch-primary/test-03.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/conch/conch-primary/test-03.ipynb",
+    "html": "inline/conch/conch-primary/test-03.html",
+    "execution_evidence": "inline/conch/conch-primary/test-03.execution.json",
+    "published_notebook_sha256": "338dc2e6b166d1adb6136df5ac220a3186de11bd9901587b2824edf21f70cf55",
+    "published_html_sha256": "765ac7bee69c4d71509756a196050d4c32e91039e3b81a44f5da654bde8bb0bc",
+    "code_cells": 7,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source/acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2,
+          3
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 4,
+        "code_cells": [
+          5
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 6,
+        "code_cells": [
+          7
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results or released scores",
+        "markdown_cell": 8,
+        "code_cells": [
+          9
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 10,
+        "code_cells": [
+          11
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. What the agent decided, and why",
+        "markdown_cell": 12,
+        "code_cells": [
+          13
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        13
+      ]
+    },
+    "status": "executed_inline"
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/conch/conch-primary/test-03.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/conch/conch-primary/test-03.execution.json",
+    "notebook_sha256": "338dc2e6b166d1adb6136df5ac220a3186de11bd9901587b2824edf21f70cf55",
+    "result_location": {
+      "notebook": "inline/conch/conch-primary/test-03.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/conch-primary-test-03.revision.json"
+    }
+  }
+}

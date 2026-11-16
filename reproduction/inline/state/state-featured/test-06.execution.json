@@ -1,0 +1,102 @@
+{
+  "analysis_id": "state-featured/test-06",
+  "notebook": "inline/state/state-featured/test-06.ipynb",
+  "html": "inline/state/state-featured/test-06.html",
+  "completed": true,
+  "host": "exxact05.broadinstitute.org",
+  "code_cells": 12,
+  "executed_cells": 12,
+  "errors": 0,
+  "notebook_sha256": "4bf4cdc89cf5f8b004098446bc9a82b4ee82dfdbda20ca1f132d53a0c521e715",
+  "html_sha256": "8d2b4c67f4f3d7dea5308144594e75eb9cc3e6899282ef7e3f1112f57e0c7945",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source/acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 5,
+      "code_cells": [
+        6,
+        7
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 8,
+      "code_cells": [
+        10,
+        12
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results or released scores",
+      "markdown_cell": 13,
+      "code_cells": [
+        14
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 15,
+      "code_cells": [
+        16,
+        17
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. What the agent decided, and why",
+      "markdown_cell": 18,
+      "code_cells": [
+        19,
+        20
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "49d1254614cf149ca4204c359e30875ee8718cc50c59c4bc59596d20156f8ab7",
+  "execution_evidence_entry_id": "state-featured/test-06",
+  "embedded_figures": 1,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      19,
+      20
+    ]
+  },
+  "input_manifests": [],
+  "elapsed_seconds": 15.832,
+  "python": "3.11.13 | packaged by conda-forge | (main, Jun  4 2025, 14:48:23) [GCC 13.3.0]",
+  "calculation_evidence": [],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/state-featured-test-06.previous-execution.json",
+      "sha256": "d193f22c790aae12a399ed2391dadea3991311599947da9c1548df318d7d4c1d"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/state-featured-test-06.revision.json",
+      "sha256": "7963c71071d3fababfb178ff6f14e9caa9394b4555260e813c023534ae3b24be"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

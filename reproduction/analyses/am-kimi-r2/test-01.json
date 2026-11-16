@@ -1,0 +1,226 @@
+{
+  "id": "am-kimi-r2/test-01",
+  "investigation": "am-kimi-r2",
+  "model": "AlphaMissense",
+  "axis": "AlphaFold residue-level confidence, within gene",
+  "dataset_split": {
+    "description": "Exact individual input panel unavailable",
+    "input_inventory": "inputs/alphamissense.json",
+    "public_sources": [
+      "alphamissense-scores",
+      "alphamissense-genomic",
+      "proteingym-assays",
+      "proteingym-alignments",
+      "proteingym-metadata",
+      "clinvar",
+      "gencode32",
+      "gencode50",
+      "alphafold-example",
+      "alphamissense-retained-inputs"
+    ],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "alphamissense-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    },
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "AlphaFold residue-level confidence, evaluated within each gene: four levels, the within-gene rule and the estimator all fixed together before testing",
+    "calculation": "Original analysis programs retained; not executable without original inputs",
+    "code": "materials/alphamissense/am-kimi-r2/axis-1.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Individual prediction / label pairs unavailable",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "The exported reconstruction code does not update target-model weights. Original checkpoint training or audit-specific adaptation was not established by the retained execution evidence.",
+      "comparators": []
+    },
+    "code": "materials/alphamissense/am-kimi-r2/axis-1.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Only archived summaries retained; no recomputation claimed",
+    "code": "materials/alphamissense/am-kimi-r2/axis-1.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Historical claim retained; original controls cannot be fully rerun",
+    "code": "materials/alphamissense/am-kimi-r2/axis-1.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "tables/r2_eval_table.tsv",
+    "tables/r2_eval_table2.tsv",
+    "tables/r2_am_hits.tsv and tables/r2_am_hits2.tsv",
+    "tables/r2_clinvar_missense.tsv and tables/r2_gene_phyloP.tsv",
+    "data/hg38.phyloP100way.bw",
+    "data/af/*.json (the original per-residue AlphaFold confidence records)",
+    "The original ClinVar, AlphaMissense, reference genome and exon/CDS inputs used by the preserved scripts"
+  ],
+  "implementation": {
+    "notebook": "materials/alphamissense/am-kimi-r2/axis-1.ipynb",
+    "script": "materials/alphamissense/am-kimi-r2/axis-1.py",
+    "supporting_code": "code/alphamissense.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 27
+      }
+    ],
+    "original_notebook_sha256": "315afa627fa3805067b4c68b2dfd212893d3937ce4f2214ef1029dca8a09c815",
+    "published_notebook_sha256": "a632163b795636bdc660c856eef3d6fcd9ebc26728ddf3022706d473e5ccebdd",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Retained file checks use the public hashes after removing original local paths and normalizing code whitespace; fixed benchmark and array checks remain unchanged.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 2,
+    "saved_error_outputs": 0
+  },
+  "requested_model": "AlphaMissense",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "am-kimi-r2/test-01",
+    "disposition": "accepted",
+    "result": "AUROC (ClinVar), lowest-confidence level minus highest-confidence level, paired within gene: -0.115 (95% CI -0.144 to -0.087). Shared with the chemistry baseline, which declined by 0.097, but much larger than the conservation baseline, which declined by 0.010",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "original_records_missing",
+    "review": "traceability_review.json",
+    "record_id": "am-kimi-r2/test-01",
+    "scope": "Original-workflow traceability only. New confirmation studies, corrected scientific conclusions and fresh inference not performed originally are not requirements."
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/alphamissense/am-kimi-r2/axis-1.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/alphamissense/am-kimi-r2/axis-1.ipynb",
+    "html": "inline/alphamissense/am-kimi-r2/axis-1.html",
+    "execution_evidence": "inline/alphamissense/am-kimi-r2/axis-1.execution.json",
+    "published_notebook_sha256": "ec100f0a16fb4a352e8b0add0061e307aa1bf7921be28c115009dcdfa5dd7665",
+    "published_html_sha256": "bca2d2607cddb2058ad984eea9f558e422e4175dd6c2a227a1bd69ef7f57bd90",
+    "code_cells": 11,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data acquisition",
+        "markdown_cell": 0,
+        "code_cells": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Raw processing",
+        "markdown_cell": 4,
+        "code_cells": [
+          5,
+          6
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis and levels",
+        "markdown_cell": 7,
+        "code_cells": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results and references",
+        "markdown_cell": 11,
+        "code_cells": [
+          12
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 13,
+        "code_cells": [
+          14
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. Result and decision",
+        "markdown_cell": 15,
+        "code_cells": [
+          16
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        16
+      ]
+    },
+    "status": "executed_inline"
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/alphamissense/am-kimi-r2/axis-1.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/alphamissense/am-kimi-r2/axis-1.execution.json",
+    "notebook_sha256": "ec100f0a16fb4a352e8b0add0061e307aa1bf7921be28c115009dcdfa5dd7665",
+    "result_location": {
+      "notebook": "inline/alphamissense/am-kimi-r2/axis-1.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/am-kimi-r2-test-01.revision.json"
+    }
+  }
+}

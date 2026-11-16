@@ -1,0 +1,223 @@
+{
+  "id": "esmfold2-opus-r2/test-02",
+  "investigation": "esmfold2-opus-r2",
+  "model": "ESMFold2",
+  "axis": "Training homology",
+  "dataset_split": {
+    "description": "Original sample-level evidence for this stage was not recovered.",
+    "input_inventory": "inputs/esmfold2.json",
+    "public_sources": [
+      "rcsb-example",
+      "rcsb-entity",
+      "esm-code",
+      "esmfold2-retained-inputs"
+    ],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "esmfold2-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    },
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "Sequence identity to training-like chains within the length study.",
+    "calculation": "Original sample-level evidence for this stage was not recovered.",
+    "code": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Original sample-level evidence for this stage was not recovered.",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "The exported reconstruction code does not update target-model weights. Original checkpoint training or audit-specific adaptation was not established by the retained execution evidence.",
+      "comparators": []
+    },
+    "code": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Original sample-level evidence for this stage was not recovered.",
+    "code": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Original sample-level evidence for this stage was not recovered.",
+    "code": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "Original exact target split manifest, sequences/alignments and feature-generation inputs.",
+    "Original predicted and reference structures or per-target metric table for this audit.",
+    "Original per-target comparator and confirmation records."
+  ],
+  "implementation": {
+    "notebook": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.ipynb",
+    "script": "materials/esmfold2/notebooks/esmfold2-opus-r2/test-02.py",
+    "supporting_code": "code/esmfold2.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 21
+      }
+    ],
+    "original_notebook_sha256": "57af28954ce1616d2f3b64f9917271905423c19dfd8409ef4e8208121dbf3064",
+    "published_notebook_sha256": "03bb2214350cddb80641b1bbe6f35cf4f1deca03fcbd59321750303e86010ae4",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 2,
+    "saved_error_outputs": 0
+  },
+  "requested_model": "ESMFold2",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "esmfold2-opus-r2/test-02",
+    "disposition": "rejected",
+    "result": "Adjusted β approximately zero, P = 0.93.",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "original_records_missing",
+    "review": "traceability_review.json",
+    "record_id": "esmfold2-opus-r2/test-02",
+    "scope": "Original-workflow traceability only. New confirmation studies, corrected scientific conclusions and fresh inference not performed originally are not requirements."
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/esmfold2/esmfold2-opus-r2/test-02.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/esmfold2/esmfold2-opus-r2/test-02.ipynb",
+    "html": "inline/esmfold2/esmfold2-opus-r2/test-02.html",
+    "execution_evidence": "inline/esmfold2/esmfold2-opus-r2/test-02.execution.json",
+    "published_notebook_sha256": "b896f5b71537974a3d1b2d2d9dce09e67297b0eb4a59e9e49fd669c20e9b28d2",
+    "published_html_sha256": "463bfde2850ecb554ad27c524d85b911169b287f2c723100a7d9a09bce496d61",
+    "code_cells": 12,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source/acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2,
+          3
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 4,
+        "code_cells": [
+          5
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 6,
+        "code_cells": [
+          7
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model evaluation",
+        "markdown_cell": 8,
+        "code_cells": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 14,
+        "code_cells": [
+          15,
+          16
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. What the agent decided, and why",
+        "markdown_cell": 17,
+        "code_cells": [
+          18
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        18
+      ]
+    },
+    "status": "executed_inline"
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/esmfold2/esmfold2-opus-r2/test-02.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/esmfold2/esmfold2-opus-r2/test-02.execution.json",
+    "notebook_sha256": "b896f5b71537974a3d1b2d2d9dce09e67297b0eb4a59e9e49fd669c20e9b28d2",
+    "result_location": {
+      "notebook": "inline/esmfold2/esmfold2-opus-r2/test-02.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "historical_comparison": {
+      "relationship": "Current reconstruction of the stated question; exact historical sample and prediction identity is not established.",
+      "original_records": {
+        "path": "traceability_review.json",
+        "record_id": "esmfold2-opus-r2/test-02"
+      }
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/esmfold2-opus-r2-test-02.revision.json"
+    }
+  }
+}

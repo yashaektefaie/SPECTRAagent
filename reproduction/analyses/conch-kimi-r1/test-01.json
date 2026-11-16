@@ -1,0 +1,224 @@
+{
+  "id": "conch-kimi-r1/test-01",
+  "investigation": "conch-kimi-r1",
+  "model": "CONCH",
+  "axis": "Effective acquisition magnification",
+  "dataset_split": {
+    "description": "Incomplete original samples.",
+    "input_inventory": "inputs/conch.json",
+    "public_sources": [
+      "nct-images",
+      "crcval-images",
+      "kather-images",
+      "nct-mirror",
+      "conch-code",
+      "conch-retained-inputs"
+    ],
+    "sample_tables": [],
+    "public_inputs": {
+      "archive": "conch-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    },
+    "scope": "supporting_implementation"
+  },
+  "axis_levels": {
+    "definition": "Effective acquisition magnification, five levels from 0.5 to 8.0 micrometre per pixel; CONCH and the baseline received identical pixels at every level",
+    "calculation": "Specification or code only.",
+    "code": "materials/conch/notebooks/conch-kimi-r1-01.py",
+    "scope": "supporting_implementation"
+  },
+  "model_evaluation": {
+    "measurements": "Missing individual predictions.",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "The exported reconstruction code does not update target-model weights. Original checkpoint training or audit-specific adaptation was not established by the retained execution evidence.",
+      "comparators": []
+    },
+    "code": "materials/conch/notebooks/conch-kimi-r1-01.py",
+    "scope": "supporting_implementation"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Not reproducible from retained inputs.",
+    "code": "materials/conch/notebooks/conch-kimi-r1-01.py",
+    "scope": "supporting_implementation"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Reported conclusion only.",
+    "code": "materials/conch/notebooks/conch-kimi-r1-01.py",
+    "scope": "supporting_implementation"
+  },
+  "reconstruction_notes": [
+    "The original VM workspace now retains REPORT.md and PROMPT.md only. Original sample manifests, target/reference individual predictions and per-level probabilities were not recovered.",
+    "Recovered scripts specify the computation, but cannot reproduce the original curve without those inputs."
+  ],
+  "implementation": {
+    "notebook": "materials/conch/notebooks/conch-kimi-r1-01.ipynb",
+    "script": "materials/conch/notebooks/conch-kimi-r1-01.py",
+    "supporting_code": "code/conch.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 47
+      },
+      {
+        "notebook_cell": 2,
+        "start_line": 48,
+        "end_line": 51
+      },
+      {
+        "notebook_cell": 3,
+        "start_line": 52,
+        "end_line": 53
+      }
+    ],
+    "original_notebook_sha256": "b0023148ba886d53397a10a5618ee7dea281f13d2b6ea81e70b4dd4b8fd68040",
+    "published_notebook_sha256": "6e1d4152a203b7cdeb693a2fa4b776c01655d7a57762a15bfb0ec65fbab29bd7",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 4,
+    "saved_error_outputs": 0
+  },
+  "requested_model": "CONCH",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "conch-kimi-r1/test-01",
+    "disposition": "accepted",
+    "result": "top-1 accuracy, 4.0 micrometre per pixel minus 0.5 micrometre per pixel: -0.527 (95% CI -0.541 to -0.513). The fixed ImageNet ResNet-50 with k-nearest-neighbour baseline received the same degraded pixels and lost 29.1% relative; even after retraining it held 0.62 accuracy where CONCH reached 0.28, so the transformed images still carried class information that CONCH used less effectively",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "original_records_missing",
+    "review": "traceability_review.json",
+    "record_id": "conch-kimi-r1/test-01",
+    "scope": "Original-workflow traceability only. New confirmation studies, corrected scientific conclusions and fresh inference not performed originally are not requirements."
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/conch/conch-kimi-r1/test-01.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/conch/conch-kimi-r1/test-01.ipynb",
+    "html": "inline/conch/conch-kimi-r1/test-01.html",
+    "execution_evidence": "inline/conch/conch-kimi-r1/test-01.execution.json",
+    "published_notebook_sha256": "a0530a0530ea6455ba32d1e129b4b63a52187af01f7630d771d4d306eb452e6f",
+    "published_html_sha256": "e28846877bce90638e58113e1bbd6f38500cdfee6800daeba48aa4a965f7b693",
+    "code_cells": 8,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source / acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 3,
+        "code_cells": [
+          4
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 5,
+        "code_cells": [
+          6
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results or released scores",
+        "markdown_cell": 7,
+        "code_cells": [
+          8
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 9,
+        "code_cells": [
+          10,
+          11
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. Decision and reason",
+        "markdown_cell": 12,
+        "code_cells": [
+          13,
+          14
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        13,
+        14
+      ]
+    },
+    "status": "executed_inline"
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  },
+  "reconstruction_notes_scope": "supporting_implementation",
+  "current_inline_analysis": {
+    "notebook": "inline/conch/conch-kimi-r1/test-01.ipynb",
+    "dataset_and_methods": {
+      "sections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Use the acquisition, sample selection, axis construction and model evaluation shown by this inline notebook."
+    },
+    "verification_boundary": "Saved executed outputs and their provenance; not a new full execution performed by the November 15 consistency correction.",
+    "execution_evidence": "inline/conch/conch-kimi-r1/test-01.execution.json",
+    "notebook_sha256": "a0530a0530ea6455ba32d1e129b4b63a52187af01f7630d771d4d306eb452e6f",
+    "result_location": {
+      "notebook": "inline/conch/conch-kimi-r1/test-01.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "interpretation_review": {
+      "scope": "Individual notebook prose, calculations and saved outputs reviewed; no fresh inference or complete scientific reexecution.",
+      "notes": "Read the reviewed Markdown beside the saved outputs; saved code-generated labels do not supersede the stated limitations.",
+      "presentation_record": "review_20261115/presentation/conch-kimi-r1-test-01.revision.json"
+    }
+  }
+}

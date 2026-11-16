@@ -1,0 +1,573 @@
+{
+  "id": "am-opus-r1/test-02",
+  "investigation": "am-opus-r1",
+  "model": "AlphaMissense",
+  "axis": "Whole-protein alignment depth",
+  "dataset_split": {
+    "description": "Original 271,201 rows and saved protein split reproduced; original lookup omitted 1,934 source variants",
+    "input_inventory": "inputs/alphamissense.json",
+    "public_sources": [
+      "alphamissense-scores",
+      "alphamissense-genomic",
+      "proteingym-assays",
+      "proteingym-alignments",
+      "proteingym-metadata",
+      "clinvar",
+      "gencode32",
+      "gencode50",
+      "alphafold-example",
+      "alphamissense-retained-inputs"
+    ],
+    "sample_tables": [
+      {
+        "source_file": "am-opus-r1/data/assay_full.csv",
+        "source_sha256": "b828a664811cc009fbdaf811d3c548213d5231f3e09ed1fed8439d5e86f1c775",
+        "path": "samples/alphamissense/2cf51dd15d1de74a.json.gz",
+        "sha256": "be0941a351ca11e9e662a1697fc6cf61cd2b4eff3f980cea8454b8c438a00f71",
+        "rows": 73,
+        "columns": [
+          "assay",
+          "acc",
+          "UniProt_ID"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/data/assay_split.csv",
+        "source_sha256": "90265489072e69c9bb26fc1e97e7d3425e59dd371f01d01bf19fe4ca3c66f959",
+        "path": "samples/alphamissense/f1d7192d6d0ef7d4.json.gz",
+        "sha256": "28059957068e6f130e28955bc863e6924895f355cd34740da564970b5c8012c9",
+        "rows": 73,
+        "columns": [
+          "assay",
+          "acc",
+          "split"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/data/original_variant_baseline_scores.parquet",
+        "source_sha256": "f86a1575d8b4d6c209cd48fcc1b25c0964f2bf55bbd53ce8ad8b2d9f87238156",
+        "path": "samples/alphamissense/bc23335e31d1183f.json.gz",
+        "sha256": "1c5724aa3466b7068712963b810ea112811a1b4127f62e6339f0c561e6dfb35f",
+        "rows": 271201,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant",
+          "UniProt_ID",
+          "split"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/data/predictions.csv",
+        "source_sha256": "6c458fc263b7c90db7cc84e48662425c540b6f6f85a52d9a7cb2cfad15d8cc9d",
+        "path": "samples/alphamissense/71e4d16326bb50f7.json.gz",
+        "sha256": "0c30992b5d72672492e6d4c20b673f7b32b085d2ad45ffb520499e85f8809d1c",
+        "rows": 271201,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/constraint_3_assay_scores.csv",
+        "source_sha256": "54b8ee50a977f66ec9d8a7748d14c33c7cb6819a03fc5e1c0d223a7afce10156",
+        "path": "samples/alphamissense/b46153c7d526137a.json.gz",
+        "sha256": "3d2baf0a2f43a134236b94f65391c93f7594f138159ad9a60a6bcac8e7dbdcf3",
+        "rows": 210,
+        "columns": [
+          "assay",
+          "level",
+          "split",
+          "acc"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/constraint_3_membership.csv.gz",
+        "source_sha256": "476e59970ace5faba1f5ccd2e098bf099e2adf36dd06ee3d2fc6ea5c7e36d3b0",
+        "path": "samples/alphamissense/fdbceb2ab2b26ede.json.gz",
+        "sha256": "a9680fcc135204110eeae14ba65e3cda22b1b020a624a125866f9132a7cdb75b",
+        "rows": 270803,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant",
+          "split",
+          "level"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/constraint_5_assay_scores.csv",
+        "source_sha256": "59eef4b4a8920683c35825960e5e81753acd9c9db2e62dd15bc23f9d8729d91c",
+        "path": "samples/alphamissense/bc744bae3e49e7bf.json.gz",
+        "sha256": "392520f8b516961549a12ed8d463879fd95b5c42356f032d55e79b348b4c9c77",
+        "rows": 325,
+        "columns": [
+          "assay",
+          "level",
+          "split",
+          "acc"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/constraint_5_membership.csv.gz",
+        "source_sha256": "864c950523148ee26c9d30037e58d72bb21fbb264acd5dd5ebc7e51608891620",
+        "path": "samples/alphamissense/ef4d3a62daa4a47b.json.gz",
+        "sha256": "48c99cbb7993be38972c5cd5bdd691c19826131f180de3e05c91fbdf0f71da37",
+        "rows": 269543,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant",
+          "split",
+          "level"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/cov_frac_3_assay_scores.csv",
+        "source_sha256": "ec6e2afbe0828cbcd42f3a91f926151d7ba7c83603b58ee2be4ae35012e9e1aa",
+        "path": "samples/alphamissense/70a681883831b709.json.gz",
+        "sha256": "b1e45ebef308a3da94055e59f38c2c7f4005ec6ef318ff9d5c731343058ac412",
+        "rows": 213,
+        "columns": [
+          "assay",
+          "level",
+          "split",
+          "acc"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/cov_frac_3_membership.csv.gz",
+        "source_sha256": "f7852765b80b4b7c9f8fb11bd15c0d93d06cb57a6b0bbb8bddd3ecbe4788e0d0",
+        "path": "samples/alphamissense/62224db1cde16ae5.json.gz",
+        "sha256": "d957993dff1a698adc58e82ce79c7827b3df5ef24d07c575c73548de356b3d7f",
+        "rows": 270968,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant",
+          "split",
+          "level"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/sample_split.csv.gz",
+        "source_sha256": "4e32b11e478f408ae6c869351aadf5e0a532dda1b4922c93c3cdc93c285759c5",
+        "path": "samples/alphamissense/d323a853fc4c532a.json.gz",
+        "sha256": "e7ee790312b70ca9f53b5ae383be4e7b554f48cf9b46fefd44e72227631b8c81",
+        "rows": 271201,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant",
+          "split"
+        ]
+      },
+      {
+        "source_file": "am-opus-r1/recomputed/variant_scores_and_features.parquet",
+        "source_sha256": "d5240c40c8956449466923553e09e93c43662ad00cf27aeac509f89c87e54f94",
+        "path": "samples/alphamissense/c804dd6939901b0c.json.gz",
+        "sha256": "f2e79fcbbc5a0c3c701a036f9a544f522f6d8fc8c057cdc9ec6d68cd44b77add",
+        "rows": 271201,
+        "columns": [
+          "assay",
+          "acc",
+          "position",
+          "mutant",
+          "UniProt_ID",
+          "split"
+        ]
+      }
+    ],
+    "public_inputs": {
+      "archive": "alphamissense-retained-inputs",
+      "catalog": "data.json",
+      "prepare": "prepare_inputs.py",
+      "notebook_preparation_cell": 0
+    },
+    "scope": "supporting_historical_analysis"
+  },
+  "axis_levels": {
+    "definition": "Neff divided by sequence length across assays.",
+    "calculation": "Residue entropy/coverage regenerated from original SwissProt; original level rules executed. Whole-protein depth remains retained metadata.",
+    "code": "materials/alphamissense/am-opus-r1/axis-2.py",
+    "scope": "supporting_historical_analysis"
+  },
+  "model_evaluation": {
+    "measurements": "Scientific input error: fragment coordinates give 37,014 incorrect AlphaMissense scores; historical replay and separate corrected-score sensitivity are both preserved",
+    "fine_tuning": {
+      "target_weight_updates_in_replay": false,
+      "target_fine_tuning_during_original_audit": null,
+      "original_training_evidence": "These calculations reuse released AlphaMissense scores without updating model weights. Upstream checkpoint training is separate from this audit.",
+      "comparators": []
+    },
+    "code": "materials/alphamissense/am-opus-r1/axis-2.py",
+    "scope": "supporting_historical_analysis"
+  },
+  "curve": {
+    "aggregation_and_uncertainty": "Original individual-measurement curve/paired effects reproduced; bootstrap calculated from assay-level observations, not summary inputs",
+    "code": "materials/alphamissense/am-opus-r1/axis-2.py",
+    "scope": "supporting_historical_analysis"
+  },
+  "insight": {
+    "comparison_controls_confirmation": "Original split and stated controls replayed; timing of independent selection is unproven. Corrected-score check is post hoc, not new confirmation",
+    "code": "materials/alphamissense/am-opus-r1/axis-2.py",
+    "scope": "supporting_historical_analysis"
+  },
+  "reconstruction_notes": [
+    "Original preprocessing command that generated supplied predictions.csv",
+    "A full cohort repair restoring the 1,934 originally omitted fragment variants, followed by scientific review",
+    "Independent evidence establishing original split timing relative to axis selection",
+    "Exact upstream weighting procedure for ProteinGym whole-protein MSA_Neff_L metadata",
+    "Original PSSM score-construction command; retained per-variant comparator scores are used",
+    "The original fragment-coordinate lookup changes 37,014 scores when corrected and omits 1,934 variants. The full corrected cohort has not been reconstructed; a same-panel sensitivity is a separate analysis."
+  ],
+  "implementation": {
+    "notebook": "materials/alphamissense/am-opus-r1/axis-2.ipynb",
+    "script": "materials/alphamissense/am-opus-r1/axis-2.py",
+    "supporting_code": "code/alphamissense.json",
+    "cell_locations": [
+      {
+        "notebook_cell": 0,
+        "start_line": 1,
+        "end_line": 17
+      },
+      {
+        "notebook_cell": 1,
+        "start_line": 18,
+        "end_line": 35
+      },
+      {
+        "notebook_cell": 2,
+        "start_line": 36,
+        "end_line": 50
+      },
+      {
+        "notebook_cell": 3,
+        "start_line": 51,
+        "end_line": 98
+      },
+      {
+        "notebook_cell": 4,
+        "start_line": 99,
+        "end_line": 121
+      },
+      {
+        "notebook_cell": 5,
+        "start_line": 122,
+        "end_line": 135
+      },
+      {
+        "notebook_cell": 6,
+        "start_line": 136,
+        "end_line": 197
+      },
+      {
+        "notebook_cell": 7,
+        "start_line": 198,
+        "end_line": 222
+      },
+      {
+        "notebook_cell": 8,
+        "start_line": 223,
+        "end_line": 234
+      },
+      {
+        "notebook_cell": 9,
+        "start_line": 235,
+        "end_line": 240
+      }
+    ],
+    "original_notebook_sha256": "18f30913f169a0e8ff058d0309db2cad9b7a44278b77695b86f4374298a4bfe1",
+    "published_notebook_sha256": "5abcd3ce10d7c271eaa7133070a089ce8f382f28c55469b3b96e5b4ae3f078b8",
+    "changes": [
+      "Code-only export; Markdown verdicts and saved outputs omitted.",
+      "Machine-specific home paths replaced with /path/to/audit-home where present.",
+      "Python export converts notebook magic syntax using IPython; notebook retains its original code syntax.",
+      "Python exports remove trailing whitespace only after checking that the parsed syntax tree is unchanged.",
+      "First cell downloads and verifies the public input archive, then locates the retained supporting code.",
+      "Retained file checks use the public hashes after removing original local paths and normalizing code whitespace; fixed benchmark and array checks remain unchanged.",
+      "Preparation works from the repository root, notebook directory, or exported script path, and can be rerun in the same kernel."
+    ],
+    "saved_code_cells": 10,
+    "saved_error_outputs": 0
+  },
+  "requested_model": "AlphaMissense",
+  "historical_decision": {
+    "source": "historical_decisions.json",
+    "record_id": "am-opus-r1/test-02",
+    "disposition": "rejected",
+    "result": "Across 73 assays agreement increased as depth decreased (ρ = −0.30). Stability assays confounded the pooled relationship.",
+    "attribution": "Recorded historical registry summary; not a new reviewer verdict"
+  },
+  "traceability_review": {
+    "coverage": "calculation_replay_packaged",
+    "review": "traceability_review.json",
+    "record_id": "am-opus-r1/test-02",
+    "scope": "Original-workflow traceability only. New confirmation studies, corrected scientific conclusions and fresh inference not performed originally are not requirements."
+  },
+  "inline_implementation": {
+    "format": "inline_analysis_notebook",
+    "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+    "html": "inline/alphamissense/am-opus-r1/test-02.html",
+    "execution_evidence": "inline/alphamissense/am-opus-r1/test-02.execution.json",
+    "published_notebook_sha256": "f51aa3edb9ed23a93f2d6de93359e5f84c4fb7cc7fcc2910e288bfcbb1451f6a",
+    "published_html_sha256": "a381604d15be2169bb2c385d10e701345ad5f19080d8c2cf393cf4ce3744ae59",
+    "code_cells": 9,
+    "sections": [
+      {
+        "number": 1,
+        "heading": "## 1. Data source / acquisition",
+        "markdown_cell": 1,
+        "code_cells": [
+          2,
+          3
+        ]
+      },
+      {
+        "number": 2,
+        "heading": "## 2. Data processing",
+        "markdown_cell": 4,
+        "code_cells": [
+          5
+        ]
+      },
+      {
+        "number": 3,
+        "heading": "## 3. Axis definition and level construction",
+        "markdown_cell": 6,
+        "code_cells": [
+          8
+        ]
+      },
+      {
+        "number": 4,
+        "heading": "## 4. Model results or released scores",
+        "markdown_cell": 9,
+        "code_cells": [
+          10,
+          11
+        ]
+      },
+      {
+        "number": 5,
+        "heading": "## 5. Curves and controls",
+        "markdown_cell": 12,
+        "code_cells": [
+          14
+        ]
+      },
+      {
+        "number": 6,
+        "heading": "## 6. Decision and reason",
+        "markdown_cell": 15,
+        "code_cells": [
+          16,
+          17
+        ]
+      }
+    ],
+    "calculated_result": {
+      "section": 6,
+      "code_cells": [
+        16,
+        17
+      ]
+    },
+    "status": "executed_inline"
+  },
+  "preferred_route": "inline_implementation",
+  "preferred_result": {
+    "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+    "section": 6,
+    "description": "Calculated decision and explanation displayed by this notebook."
+  },
+  "analysis_metadata_scope": {
+    "preferred_analysis": "current_inline_analysis",
+    "supporting_historical_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight",
+      "reconstruction_notes"
+    ],
+    "supporting_implementation": "implementation",
+    "description": "The top-level scientific fields and reconstruction notes describe the preserved historical supporting implementation. The corrected preferred notebook is described by current_inline_analysis."
+  },
+  "reconstruction_notes_scope": {
+    "implementation": "implementation",
+    "scope": "supporting_historical_analysis",
+    "current_limitations": "current_inline_analysis.limitations"
+  },
+  "current_inline_analysis": {
+    "scope": "corrected_inline_analysis",
+    "evidence": {
+      "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+      "notebook_sha256": "f51aa3edb9ed23a93f2d6de93359e5f84c4fb7cc7fcc2910e288bfcbb1451f6a",
+      "execution_record": "inline/alphamissense/am-opus-r1/test-02.execution.json",
+      "execution_record_sha256": "c26473ed5d4901b42938e83bd469eee5325099990a26b0034fd5568e9134bcb8",
+      "cohort_output_cell": 10,
+      "result_section": 6,
+      "result_code_cells": [
+        16,
+        17
+      ],
+      "cell_index_base": 0,
+      "verification_method": "Full notebook reexecution from pinned public inputs; current numerical metadata is bound to the exported correction results and execution record.",
+      "statistical_result": {
+        "path": "corrections/dependence_20261116/alphamissense/current_results.json",
+        "sha256": "4a94926079581dd52dce4d58bd6cf85a74ee9fa9400f0d97819aa1c6a3ef3382"
+      }
+    },
+    "dataset_split": {
+      "description": "Corrected official-score joins for the 73-assay, 64-protein panel, before axis-specific eligibility.",
+      "variants": 273135,
+      "assays": 73,
+      "proteins": 64,
+      "missing_released_scores": 0,
+      "historical_supporting_variants": 271201,
+      "restored_variants": 1934,
+      "splits_before_axis_eligibility": {
+        "confirmation": {
+          "variants": 133682,
+          "assays": 35,
+          "proteins": 30
+        },
+        "discovery": {
+          "variants": 139453,
+          "assays": 38,
+          "proteins": 34
+        }
+      },
+      "split_rule": "Discovery uses even MD5(accession) parity; all other accessions are assigned to confirmation.",
+      "membership_scope": "The full source cohort is distinct from the eligible assays and variants contributing to each axis contrast."
+    },
+    "axis_levels": {
+      "definition": "ProteinGym whole-protein effective alignment depth, MSA_Neff_L; MSA_N_eff / MSA_len is shown as an input check.",
+      "levels": "Continuous assay-level screen; no within-assay low/high levels.",
+      "upstream_scope": "The depth metadata are released inputs; this notebook does not regenerate their original sequence-weighting calculation.",
+      "code_cells": [
+        8
+      ]
+    },
+    "model_evaluation": {
+      "description": "Assay-local substitutions are mapped to the pinned Swiss-Prot canonical sequence before joining official AlphaMissense scores by accession and mapped substitution. Exact substring offsets are used when available, otherwise local sequence alignment with a matching wild-type residue is required.",
+      "score_source": "Released official AlphaMissense amino-acid substitution scores.",
+      "fresh_target_inference": false,
+      "target_fine_tuning": false,
+      "score_join_code_cells": [
+        10
+      ],
+      "performance": "Absolute Spearman correlation of released AlphaMissense scores with DMS measurements within each assay.",
+      "comparators": []
+    },
+    "curve": {
+      "reported_result": {
+        "control_associations": [
+          {
+            "subset": "All",
+            "n_assays": 73,
+            "n_proteins": 64,
+            "rho": 0.046035174416563,
+            "low": -0.23126121119966,
+            "high": 0.31269266527847,
+            "valid_bootstrap_draws": 10000,
+            "interval_method": "protein-block percentile bootstrap; Spearman reranked within each draw",
+            "limited_clusters": false
+          },
+          {
+            "subset": "Excluding stability",
+            "n_assays": 59,
+            "n_proteins": 50,
+            "rho": 0.154956746441146,
+            "low": -0.150169608119837,
+            "high": 0.454656815707005,
+            "valid_bootstrap_draws": 10000,
+            "interval_method": "protein-block percentile bootstrap; Spearman reranked within each draw",
+            "limited_clusters": false
+          },
+          {
+            "subset": "Stability only",
+            "n_assays": 14,
+            "n_proteins": 14,
+            "rho": -0.243956043956044,
+            "low": -0.674851026973521,
+            "high": 0.356016889514426,
+            "valid_bootstrap_draws": 10000,
+            "interval_method": "protein-block percentile bootstrap; Spearman reranked within each draw",
+            "limited_clusters": false
+          },
+          {
+            "subset": "Discovery",
+            "n_assays": 38,
+            "n_proteins": 34,
+            "rho": 0.057896466309836,
+            "low": -0.32078709442103,
+            "high": 0.409945940403691,
+            "valid_bootstrap_draws": 10000,
+            "interval_method": "protein-block percentile bootstrap; Spearman reranked within each draw",
+            "limited_clusters": false
+          },
+          {
+            "subset": "Confirmation",
+            "n_assays": 35,
+            "n_proteins": 30,
+            "rho": 0.008685298223544,
+            "low": -0.402084656424803,
+            "high": 0.422912467669898,
+            "valid_bootstrap_draws": 10000,
+            "interval_method": "protein-block percentile bootstrap; Spearman reranked within each draw",
+            "limited_clusters": false
+          }
+        ],
+        "uncertainty": "protein-block percentile bootstrap; Spearman reranked within each draw; no iid p-values"
+      },
+      "aggregation_and_uncertainty": "Spearman correlation across the original assay rows. Percentile 95% intervals use 10,000 whole-protein bootstrap draws, retaining all assays of each selected protein and reranking each expanded draw. No iid analytic p-values or bootstrap-tail p-values. Assay and protein counts are reported; intervals are nominal and are not adjusted for the exploratory comparisons."
+    },
+    "insight": {
+      "interpretation": "The declared protein-cluster intervals do not establish a consistently positive depth association. Nominal within-panel estimates using the corrected official-score join; reconstructed splits do not establish independence of original axis selection.",
+      "comparator_contrasts": [],
+      "confirmation_scope": "Reported split results are part of this corrected reconstruction; they do not establish independence from historical selection."
+    },
+    "limitations": [
+      "Protein-cluster uncertainty is conditional on this retained assay panel. The intervals are pointwise and do not correct for multiple exploratory comparisons.",
+      "The published sample tables in the top-level dataset_split belong to the historical supporting implementation. Current membership and scored-table files are generated by the inline notebook.",
+      "A reconstruction on previously studied assays does not establish that the original axis selection was independent of confirmation outcomes.",
+      "The original sequence-weighting procedure underlying the released whole-protein depth metadata is not regenerated here."
+    ],
+    "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+    "execution_evidence": "inline/alphamissense/am-opus-r1/test-02.execution.json",
+    "notebook_sha256": "f51aa3edb9ed23a93f2d6de93359e5f84c4fb7cc7fcc2910e288bfcbb1451f6a",
+    "result_location": {
+      "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+      "section": 6,
+      "description": "Calculated decision and explanation displayed by this notebook."
+    },
+    "verification_boundary": "Every visible code cell was executed from four checksum-pinned public raw sources, including the official corrected-position AlphaMissense score join. No fresh model inference or audit-specific fine-tuning. Protein clustering changes uncertainty and its interpretation; reconstructed partitions remain within the original fixed panel. The combined current_results.json is assembled directly from each notebook's exported CURRENT_RESULTS.json by corrections/dependence_20261116/alphamissense/build_current_results.py. This full raw reconstruction is not claimed to reproduce historical floating-point values byte for byte.",
+    "scientific_correction": {
+      "record": "corrections/dependence_20261116/records/am-opus-r1-test-02.scientific-revision.json",
+      "execution_scope": "full_notebook_reexecuted",
+      "summary": "Reexecuted all code cells with protein-aware uncertainty and the corrected 273,135-variant score join; original assay weighting and axis definitions are retained. Historical-to-current numerical replay differences are reported separately."
+    }
+  },
+  "scientific_record_scope": {
+    "supporting_fields": [
+      "dataset_split",
+      "axis_levels",
+      "model_evaluation",
+      "curve",
+      "insight"
+    ],
+    "supporting_implementation": "implementation",
+    "current_fields": "current_inline_analysis",
+    "historical_result": "historical_decision",
+    "note": "Supporting fields describe the separately retained implementation. Use current_inline_analysis for the preferred notebook; historical equivalence is not inferred from successful execution."
+  }
+}

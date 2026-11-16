@@ -1,0 +1,116 @@
+{
+  "analysis_id": "esmfold2-featured/test-09",
+  "notebook": "inline/esmfold2/esmfold2-featured/test-09.ipynb",
+  "html": "inline/esmfold2/esmfold2-featured/test-09.html",
+  "completed": true,
+  "host": "exxact05.broadinstitute.org",
+  "code_cells": 23,
+  "executed_cells": 23,
+  "errors": 0,
+  "notebook_sha256": "8305a03622e107a04da2cc495d7b915daba0a65b54a6e8bb7c9edceba46e16bb",
+  "html_sha256": "6a2488ace917c02d0c286e287a14cba9f96d4ec8f8bf116e88a6693a548897a9",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source/acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 6,
+      "code_cells": [
+        7,
+        8
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 9,
+      "code_cells": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results or released scores",
+      "markdown_cell": 19,
+      "code_cells": [
+        20,
+        21
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 22,
+      "code_cells": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. What the agent decided, and why",
+      "markdown_cell": 28,
+      "code_cells": [
+        29
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "83c300ad90baa4e421285fdc86f78966b6ebb87e6d7b2031ac742f59fd8a344b",
+  "execution_evidence_entry_id": "esmfold2-featured/test-09",
+  "embedded_figures": 5,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      29
+    ]
+  },
+  "input_manifests": [],
+  "elapsed_seconds": 66.98,
+  "calculation_evidence": [
+    {
+      "path": "inline/esmfold2/esmfold2-featured/test-09-evidence/CALCULATION_RECEIPT.json",
+      "sha256": "e482be425eb3f090faff96b2e5e946186f5f794b50966cf48104a64f7a6c5f92"
+    }
+  ],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/esmfold2-featured-test-09.previous-execution.json",
+      "sha256": "0eaf0ca856bfdcb3d606930d92de33c2875ba2ab715d09b888d3436cc42cdd63"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/esmfold2-featured-test-09.revision.json",
+      "sha256": "eb9aef11f9f9b170c9d790aa7448d3e6db9bd148d404c51750816cf037a17584"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

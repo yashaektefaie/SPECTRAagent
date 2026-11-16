@@ -1,0 +1,106 @@
+{
+  "analysis_id": "am-opus-r1/test-02",
+  "notebook": "inline/alphamissense/am-opus-r1/test-02.ipynb",
+  "html": "inline/alphamissense/am-opus-r1/test-02.html",
+  "completed": true,
+  "host": "Shreys-MacBook-Pro",
+  "python": "3.13.2",
+  "elapsed_seconds": 86.28435979201458,
+  "execution_scope": "full_notebook_reexecuted",
+  "code_cells": 9,
+  "executed_cells": 9,
+  "errors": 0,
+  "notebook_sha256": "f51aa3edb9ed23a93f2d6de93359e5f84c4fb7cc7fcc2910e288bfcbb1451f6a",
+  "html_sha256": "a381604d15be2169bb2c385d10e701345ad5f19080d8c2cf393cf4ce3744ae59",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source / acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 4,
+      "code_cells": [
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 6,
+      "code_cells": [
+        8
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results or released scores",
+      "markdown_cell": 9,
+      "code_cells": [
+        10,
+        11
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 12,
+      "code_cells": [
+        14
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. Decision and reason",
+      "markdown_cell": 15,
+      "code_cells": [
+        16,
+        17
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      16,
+      17
+    ]
+  },
+  "embedded_figures": 1,
+  "checks": [
+    "scientific_revision_artifacts_and_executed_cell_hashes",
+    "unchanged_cells_match_archived_notebook",
+    "no_error_outputs",
+    "six_sections_and_inline_code",
+    "all_code_cells_executed"
+  ],
+  "scientific_revision": {
+    "schema_version": 1,
+    "scientific_reexecution": true,
+    "mode": "full_notebook",
+    "previous_execution_evidence": {
+      "path": "corrections/dependence_20261116/records/am-opus-r1-test-02.previous-execution.json",
+      "sha256": "04b74c94efbebc8a99c31ada042c84522e1deecdd4f73dfda35eb733ce1cc561",
+      "bytes": 2784
+    },
+    "original_notebook_snapshot": {
+      "path": "corrections/dependence_20261116/records/am-opus-r1-test-02.original.ipynb.gz",
+      "sha256": "771a7f4949fe9817db358b9a2e2f87ddb4efe292fdeaefa460711985749f1e77",
+      "bytes": 82646,
+      "compression": "gzip",
+      "notebook_sha256": "61ba3165e3ac48b13dd235fe88a95b206354ed6d8fa37f245acf7036eaa4d248"
+    },
+    "record": {
+      "path": "corrections/dependence_20261116/records/am-opus-r1-test-02.scientific-revision.json",
+      "sha256": "2faf76a926cb3fb411d7adf7df1244e42142113d45d9791e43d85f9d254c1466",
+      "bytes": 15470
+    }
+  }
+}

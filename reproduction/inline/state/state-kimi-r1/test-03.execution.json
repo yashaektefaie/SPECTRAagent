@@ -1,0 +1,108 @@
+{
+  "analysis_id": "state-kimi-r1/test-03",
+  "notebook": "inline/state/state-kimi-r1/test-03.ipynb",
+  "html": "inline/state/state-kimi-r1/test-03.html",
+  "completed": true,
+  "host": "Shreys-MacBook-Pro",
+  "python": "3.13.2",
+  "elapsed_seconds": 8.564367334125564,
+  "execution_scope": "selected_cells_reexecuted",
+  "code_cells": 12,
+  "executed_cells": 2,
+  "errors": 0,
+  "notebook_sha256": "3f3c08754084cb661c3df0d69a5ffef67ea564570861c6e1705d32fe77413024",
+  "html_sha256": "b8b1ea6cd0a1823b9dd2f5e6bde0a62de320cf7999eee51b04b4b24f0691d64f",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data source and acquisition",
+      "markdown_cell": 1,
+      "code_cells": [
+        2,
+        3
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Data processing",
+      "markdown_cell": 4,
+      "code_cells": [
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis definition and level construction",
+      "markdown_cell": 6,
+      "code_cells": [
+        7
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results and reference scores",
+      "markdown_cell": 8,
+      "code_cells": [
+        9
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 10,
+      "code_cells": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. What the agent decided, and why",
+      "markdown_cell": 16,
+      "code_cells": [
+        17,
+        18
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      17,
+      18
+    ]
+  },
+  "embedded_figures": 9,
+  "checks": [
+    "scientific_revision_artifacts_and_executed_cell_hashes",
+    "unchanged_cells_match_archived_notebook",
+    "no_error_outputs",
+    "six_sections_and_inline_code"
+  ],
+  "scientific_revision": {
+    "schema_version": 1,
+    "scientific_reexecution": true,
+    "mode": "selected_cells",
+    "previous_execution_evidence": {
+      "path": "corrections/scientific_20261115/records/state-kimi-r1-test-03.previous-execution.json",
+      "sha256": "d8ef84ae5f0f21a2e05e6389cadce3e5f17abd15adba2a502716b1cd5ff89285",
+      "bytes": 2684
+    },
+    "original_notebook_snapshot": {
+      "path": "corrections/scientific_20261115/records/state-kimi-r1-test-03.original.ipynb.gz",
+      "sha256": "7480c2ecb0fe0d981f0dadadb14e72ce96c57c48335ca2bad0763a0a9e8e771a",
+      "bytes": 524385,
+      "compression": "gzip",
+      "notebook_sha256": "5393ad0380c3b9eea7af3ffc6b29ab178c472e6ba0d63b72c15db50e353816c5"
+    },
+    "record": {
+      "path": "corrections/scientific_20261115/records/state-kimi-r1-test-03.scientific-revision.json",
+      "sha256": "0fb37a8d5a4c52c4f0616c6a3ed4c130ee3c871018b86ef705b9c3b23c928d27",
+      "bytes": 17696
+    }
+  }
+}

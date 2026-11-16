@@ -1,0 +1,102 @@
+{
+  "analysis_id": "am-kimi-r1/test-03",
+  "notebook": "inline/alphamissense/am-kimi-r1/axis-3.ipynb",
+  "html": "inline/alphamissense/am-kimi-r1/axis-3.html",
+  "completed": true,
+  "host": "exxact05.broadinstitute.org",
+  "code_cells": 8,
+  "executed_cells": 8,
+  "errors": 0,
+  "notebook_sha256": "abe78e462c83596c0ee20b535502188956c99cbd255e0c7963c56a3389abe165",
+  "html_sha256": "6deb3401e86bae41546734f20823d1db5af79576578078ea0ba335bfe569d87d",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data acquisition",
+      "markdown_cell": 0,
+      "code_cells": [
+        1,
+        2
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Raw processing",
+      "markdown_cell": 3,
+      "code_cells": [
+        4,
+        5
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis and levels",
+      "markdown_cell": 6,
+      "code_cells": [
+        7
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Model results and fixed references",
+      "markdown_cell": 8,
+      "code_cells": [
+        9
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 10,
+      "code_cells": [
+        11
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. Result and decision",
+      "markdown_cell": 12,
+      "code_cells": [
+        13
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "execution_evidence_source_sha256": "6c15bc68a05f53258075fd0ee69ed608df2b410899f4e87718ee5c8b50247fff",
+  "execution_evidence_entry_id": "am-kimi-r1/axis-3",
+  "embedded_figures": 1,
+  "checks": [
+    "notebook_and_html_hash_match_execution_evidence",
+    "all_code_cells_executed",
+    "no_error_outputs",
+    "six_sections_and_executed_inline_code",
+    "inline_code_static_check"
+  ],
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      13
+    ]
+  },
+  "input_manifests": [],
+  "elapsed_seconds": 140.54212403297424,
+  "python": "/ewsc/yektefai/spectra_runs/alphamissense_nonprimary_reconstruction_20261109/.venv/bin/python",
+  "calculation_evidence": [
+    {
+      "path": "inline/alphamissense/am-kimi-r1/axis-3-evidence/execution.json",
+      "sha256": "ed359b45f59073d80e2b55383b1c5a2b3ae02e8776c6c355328858042fb590fe"
+    }
+  ],
+  "presentation_revision": {
+    "scientific_reexecution": false,
+    "original_execution_evidence": {
+      "path": "review_20261115/presentation/am-kimi-r1-test-03.previous-execution.json",
+      "sha256": "8b4e126a9036b1fc9de6aca5beaccf1911f989e3b00fea24d9ba6c763ad90f88"
+    },
+    "correction_record": {
+      "path": "review_20261115/presentation/am-kimi-r1-test-03.revision.json",
+      "sha256": "c2ddcb044a10441bcf16145938651a997fbddd870190fc234695153d7feb0db0"
+    }
+  },
+  "presentation_note": "The original execution is retained separately. This revision changes explanatory Markdown and HTML layout; scientific code, saved numbers and figures are unchanged."
+}

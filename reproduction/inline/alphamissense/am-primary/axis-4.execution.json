@@ -1,0 +1,104 @@
+{
+  "analysis_id": "am-primary/test-04",
+  "notebook": "inline/alphamissense/am-primary/axis-4.ipynb",
+  "html": "inline/alphamissense/am-primary/axis-4.html",
+  "completed": true,
+  "host": "Shreys-MacBook-Pro",
+  "python": "3.13.2",
+  "elapsed_seconds": 5.797888458939269,
+  "execution_scope": "selected_cells_reexecuted",
+  "code_cells": 9,
+  "executed_cells": 2,
+  "errors": 0,
+  "notebook_sha256": "1cfee145e6c1a4a08d87a77d5f8c41f86ff35c0d336097bd683a6a896b0770f0",
+  "html_sha256": "3d6c107fd7fd80af880e8cf370bbbc0683f6b3cfed6b75a80b0b976fdeb33264",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "## 1. Data acquisition",
+      "markdown_cell": 0,
+      "code_cells": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "## 2. Raw processing",
+      "markdown_cell": 5,
+      "code_cells": [
+        6
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "## 3. Axis and levels",
+      "markdown_cell": 7,
+      "code_cells": [
+        8
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "## 4. Released model scores and reference construction",
+      "markdown_cell": 9,
+      "code_cells": [
+        10
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "## 5. Curves and controls",
+      "markdown_cell": 11,
+      "code_cells": [
+        12
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "## 6. Result and decision",
+      "markdown_cell": 13,
+      "code_cells": [
+        14
+      ]
+    }
+  ],
+  "cell_index_base": 0,
+  "result_location": {
+    "section": 6,
+    "code_cells": [
+      14
+    ]
+  },
+  "embedded_figures": 2,
+  "checks": [
+    "scientific_revision_artifacts_and_executed_cell_hashes",
+    "unchanged_cells_match_archived_notebook",
+    "no_error_outputs",
+    "six_sections_and_inline_code"
+  ],
+  "scientific_revision": {
+    "schema_version": 1,
+    "scientific_reexecution": true,
+    "mode": "selected_cells",
+    "previous_execution_evidence": {
+      "path": "corrections/scientific_20261115/records/am-primary-test-04.previous-execution.json",
+      "sha256": "13f4fdb308a6245ef6c1623187d663f5cd25e8cf968faee4719eccb202d5e8d3",
+      "bytes": 2944
+    },
+    "original_notebook_snapshot": {
+      "path": "corrections/scientific_20261115/records/am-primary-test-04.original.ipynb.gz",
+      "sha256": "a8b4668640eeb2306d770b0222d003976adcc465ac3d5924abde9b2eca8be686",
+      "bytes": 77608,
+      "compression": "gzip",
+      "notebook_sha256": "c23a60e71319890b26f136b059aa91e9c1e5a2810b959dad20de373ee624aee9"
+    },
+    "record": {
+      "path": "corrections/scientific_20261115/records/am-primary-test-04.scientific-revision.json",
+      "sha256": "22e642ecc13a5920ccd23f018eacf353e5edb13e95155af4cba8acbced94e9c9",
+      "bytes": 14274
+    }
+  }
+}
